@@ -157,33 +157,14 @@
   },
   "split_risk": 0.0,
   "split_top": [],
-  "noctl_mcs": 39,
+  "noctl_mcs": 42,
   "noctl_by_size": {
-   "1": 2,
-   "2": 1,
-   "3": 36
+   "1": 0,
+   "2": 0,
+   "3": 42
   },
-  "noctl_risk": 0.004025120874999999,
+  "noctl_risk": 1.43375e-07,
   "noctl_top": [
-   [
-    0.003,
-    [
-     "host arb (arbiter site)"
-    ]
-   ],
-   [
-    0.001,
-    [
-     "feed 1 (arbiter site)"
-    ]
-   ],
-   [
-    2.5e-05,
-    [
-     "leased channel main CC-arbiter site",
-     "leased channel backup CC-arbiter site"
-    ]
-   ],
    [
     2e-08,
     [
@@ -201,10 +182,34 @@
     ]
    ],
    [
+    1.2e-08,
+    [
+     "host scada1 (main CC)",
+     "host scada2 (main CC)",
+     "host arb (arbiter site)"
+    ]
+   ],
+   [
+    1.2e-08,
+    [
+     "host scada1 (backup CC)",
+     "host scada2 (backup CC)",
+     "host arb (arbiter site)"
+    ]
+   ],
+   [
     8e-09,
     [
      "host scada1 (main CC)",
      "host scada2 (main CC)",
+     "host hmi1 (backup CC)"
+    ]
+   ],
+   [
+    8e-09,
+    [
+     "host hmi1 (main CC)",
+     "host hmi2 (main CC)",
      "host hmi1 (backup CC)"
     ]
    ]
