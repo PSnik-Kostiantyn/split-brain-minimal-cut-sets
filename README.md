@@ -1,6 +1,6 @@
 # split-brain-minimal-cut-sets
 
-Code and results for the paper "Minimal failure cut sets for split-brain risk assessment and redundancy planning in redundant control systems" by Kostiantyn Sinko, Dmytro Sinko and Hryhoriy Kravtsov (submitted).
+Code and results for the paper "Minimal failure cut sets for split-brain risk assessment and redundancy planning in redundant control systems" by Kostiantyn Sinko, Dmytro Sinko, Hryhoriy Kravtsov and Volodymyr Artemchuk (submitted).
 
 A split brain happens when parts of a redundant system lose contact and each part keeps acting as the master. Whether it can happen depends on shared infrastructure, such as carrier channels between sites, hosts that carry several service instances and power feeders that carry several hosts. The paper treats split brain as a non-coherent top event over these failure units, enumerates its minimal cut sets up to size 3, uses the sum of cut set probabilities as a risk estimate and as an objective for redundancy planning, and applies all of it to a SCADA system with a main and a backup control centre.
 
@@ -118,7 +118,7 @@ The published code was run again from a clean copy of this repository with the v
 
 ## Citation
 
-K. Sinko, D. Sinko, H. Kravtsov, Minimal failure cut sets for split-brain risk assessment and redundancy planning in redundant control systems, submitted. The full reference will be added once the paper is published.
+K. Sinko, D. Sinko, H. Kravtsov, V. Artemchuk, Minimal failure cut sets for split-brain risk assessment and redundancy planning in redundant control systems, submitted. The full reference will be added once the paper is published.
 
 ## License
 
