@@ -1,0 +1,156 @@
+=== small: 30 clusters
+--- B=2
+  Random             sum  92.6% [85.8, 96.6] median  90.9% match 3.5/29 harm 202
+  Local rule         sum  91.9% [82.4, 98.0] median  92.5% match 3.0/29 harm 11
+  Centrality         sum  86.0% [75.2, 92.7] median  80.4% match 8.0/29 harm 5
+  Birnbaum           sum  76.0% [61.5, 84.8] median  70.1% match 28.0/29 harm 0
+  Fussell–Vesely     sum  76.0% [61.5, 84.8] median  70.1% match 28.0/29 harm 0
+  Static ranking     sum  76.0% [61.5, 84.8] median  70.1% match 28.0/29 harm 0
+  Greedy             sum  76.0% [61.5, 84.9] median  70.1% match 27.0/29 harm 0
+  Exhaustive by (1)  sum  76.0% [61.5, 84.9] median  70.1% match 27.0/29 harm 0
+  fv-random: -16.61 pp [-24.63, -11.66] nonzero pairs 29, p 1.23e-07
+  naive-random: -0.66 pp [-5.61, +3.18] nonzero pairs 29, p 0.983
+  central-random: -6.63 pp [-12.56, -1.13] nonzero pairs 29, p 0.00694
+  birnbaum-fv: +0.00 pp [+0.00, +0.00] nonzero pairs 0, p 1
+  greedy-fv: +0.01 pp [+0.00, +0.04] nonzero pairs 1, p 0.317
+  best_R-greedy: +0.00 pp [+0.00, +0.00] nonzero pairs 0, p 1
+  best_R-fv: +0.01 pp [+0.00, +0.04] nonzero pairs 1, p 0.317
+  reference strictly better than every strategy and random plan, found only among best_R/topR: 2/29
+--- B=4
+  Random             sum  74.6% [68.2, 79.7] median  68.7% match 2.5/29 harm 81
+  Local rule         sum  85.6% [72.9, 93.0] median  76.3% match 1.0/29 harm 5
+  Centrality         sum  80.1% [61.8, 90.5] median  70.5% match 1.0/29 harm 3
+  Birnbaum           sum  39.8% [24.8, 50.1] median  30.5% match 18.0/29 harm 0
+  Fussell–Vesely     sum  39.8% [24.8, 50.1] median  30.5% match 18.0/29 harm 0
+  Static ranking     sum  39.8% [24.8, 50.1] median  30.5% match 18.0/29 harm 0
+  Greedy             sum  39.4% [24.3, 49.7] median  30.2% match 23.0/29 harm 0
+  Exhaustive by (1)  sum  37.4% [22.0, 47.7] median  24.9% match 28.0/29 harm 0
+  fv-random: -34.75 pp [-51.44, -25.46] nonzero pairs 29, p 2.05e-07
+  naive-random: +11.03 pp [+2.90, +17.62] nonzero pairs 29, p 0.00254
+  central-random: +5.49 pp [-7.26, +13.29] nonzero pairs 29, p 0.314
+  birnbaum-fv: +0.00 pp [+0.00, +0.00] nonzero pairs 0, p 1
+  greedy-fv: -0.41 pp [-1.40, -0.02] nonzero pairs 7, p 0.018
+  best_R-greedy: -2.07 pp [-5.15, -0.31] nonzero pairs 5, p 0.0431
+  best_R-fv: -2.48 pp [-5.75, -0.63] nonzero pairs 12, p 0.00222
+  reference strictly better than every strategy and random plan, found only among best_R/topR: 5/29
+--- B=6
+  Random             sum  62.9% [51.7, 70.1] median  49.6% match 2.1/29 harm 29
+  Local rule         sum  76.7% [57.6, 88.2] median  61.2% match 1.0/29 harm 2
+  Centrality         sum  77.2% [57.2, 89.4] median  66.2% match 1.0/29 harm 3
+  Birnbaum           sum  21.2% [13.1, 34.7] median  17.5% match 22.0/29 harm 0
+  Fussell–Vesely     sum  22.4% [13.8, 36.3] median  17.5% match 19.0/29 harm 0
+  Static ranking     sum  22.4% [13.8, 36.3] median  17.5% match 19.0/29 harm 0
+  Greedy             sum  21.9% [13.6, 35.5] median  17.5% match 19.0/29 harm 0
+  Exhaustive by (1)  sum  20.4% [12.3, 33.7] median  12.1% match 28.0/29 harm 0
+  fv-random: -40.47 pp [-52.31, -23.97] nonzero pairs 29, p 4.7e-06
+  naive-random: +13.80 pp [+2.82, +22.49] nonzero pairs 29, p 0.0308
+  central-random: +14.34 pp [+2.30, +24.38] nonzero pairs 29, p 0.00299
+  birnbaum-fv: -1.18 pp [-3.28, +0.00] nonzero pairs 3, p 0.109
+  greedy-fv: -0.53 pp [-2.39, +1.29] nonzero pairs 14, p 0.245
+  best_R-greedy: -1.46 pp [-3.71, -0.32] nonzero pairs 9, p 0.0109
+  best_R-fv: -1.98 pp [-4.67, -0.55] nonzero pairs 10, p 0.00691
+  reference strictly better than every strategy and random plan, found only among best_R/topR: 6/29
+=== alt: 30 clusters
+--- B=2
+  Random             sum  90.9% [88.8, 94.6] median  90.9% match 3.2/24 harm 170
+  Local rule         sum  84.2% [75.4, 94.8] median  95.5% match 3.0/24 harm 8
+  Centrality         sum  73.3% [66.3, 82.8] median  85.4% match 6.0/24 harm 7
+  Birnbaum           sum  66.6% [63.1, 73.5] median  65.5% match 23.0/24 harm 1
+  Fussell–Vesely     sum  66.6% [63.1, 73.5] median  65.5% match 23.0/24 harm 1
+  Static ranking     sum  66.6% [63.1, 73.5] median  65.5% match 23.0/24 harm 1
+  Greedy             sum  66.6% [63.1, 73.5] median  65.5% match 23.0/24 harm 1
+  Exhaustive by (1)  sum  66.6% [63.1, 73.5] median  65.5% match 23.0/24 harm 1
+  fv-random: -24.35 pp [-27.78, -19.64] nonzero pairs 24, p 1.19e-07
+  naive-random: -6.67 pp [-17.51, +4.01] nonzero pairs 24, p 0.812
+  central-random: -17.63 pp [-24.01, -9.26] nonzero pairs 24, p 0.0211
+  birnbaum-fv: +0.00 pp [+0.00, +0.00] nonzero pairs 0, p 1
+  greedy-fv: +0.00 pp [+0.00, +0.00] nonzero pairs 1, p 0.317
+  best_R-greedy: +0.00 pp [+0.00, +0.00] nonzero pairs 0, p 1
+  best_R-fv: +0.00 pp [+0.00, +0.00] nonzero pairs 1, p 0.317
+  reference strictly better than every strategy and random plan, found only among best_R/topR: 1/24
+--- B=4
+  Random             sum  83.7% [81.2, 85.9] median  75.8% match 1.7/24 harm 77
+  Local rule         sum  94.8% [86.9, 100.6] median  96.4% match 2.0/24 harm 6
+  Centrality         sum  67.9% [64.1, 75.4] median  68.0% match 0.0/24 harm 2
+  Birnbaum           sum  46.2% [27.2, 56.2] median  34.4% match 17.0/24 harm 0
+  Fussell–Vesely     sum  46.3% [27.6, 56.3] median  34.4% match 16.0/24 harm 0
+  Static ranking     sum  46.3% [27.6, 56.3] median  34.4% match 16.0/24 harm 0
+  Greedy             sum  46.1% [27.0, 56.2] median  29.2% match 20.0/24 harm 0
+  Exhaustive by (1)  sum  45.8% [26.4, 55.9] median  29.2% match 24.0/24 harm 0
+  fv-random: -37.41 pp [-56.12, -26.41] nonzero pairs 24, p 1.19e-07
+  naive-random: +11.03 pp [+4.69, +16.74] nonzero pairs 24, p 0.00533
+  central-random: -15.82 pp [-19.55, -7.59] nonzero pairs 24, p 0.491
+  birnbaum-fv: -0.17 pp [-0.83, +0.00] nonzero pairs 1, p 0.317
+  greedy-fv: -0.21 pp [-0.95, -0.00] nonzero pairs 5, p 0.0431
+  best_R-greedy: -0.29 pp [-1.15, -0.01] nonzero pairs 4, p 0.0679
+  best_R-fv: -0.50 pp [-1.76, -0.04] nonzero pairs 9, p 0.00769
+  reference strictly better than every strategy and random plan, found only among best_R/topR: 3/24
+--- B=6
+  Random             sum  74.7% [71.6, 77.3] median  68.9% match 1.3/24 harm 58
+  Local rule         sum  77.9% [68.7, 89.6] median  72.6% match 1.0/24 harm 4
+  Centrality         sum  68.2% [63.5, 75.9] median  66.2% match 1.0/24 harm 2
+  Birnbaum           sum  38.8% [23.1, 45.7] median  20.0% match 22.0/24 harm 0
+  Fussell–Vesely     sum  38.8% [23.1, 45.8] median  20.0% match 21.0/24 harm 0
+  Static ranking     sum  38.8% [23.1, 45.8] median  20.0% match 21.0/24 harm 0
+  Greedy             sum  38.8% [23.2, 45.7] median  19.4% match 22.0/24 harm 0
+  Exhaustive by (1)  sum  38.8% [23.1, 45.7] median  19.4% match 24.0/24 harm 0
+  fv-random: -35.92 pp [-51.76, -28.55] nonzero pairs 24, p 1.19e-07
+  naive-random: +3.18 pp [-7.37, +16.73] nonzero pairs 24, p 0.114
+  central-random: -6.59 pp [-10.17, +0.26] nonzero pairs 24, p 0.989
+  birnbaum-fv: -0.02 pp [-0.11, +0.00] nonzero pairs 1, p 0.317
+  greedy-fv: -0.01 pp [-0.05, +0.02] nonzero pairs 4, p 0.715
+  best_R-greedy: -0.03 pp [-0.13, -0.00] nonzero pairs 4, p 0.0679
+  best_R-fv: -0.04 pp [-0.16, -0.00] nonzero pairs 5, p 0.0431
+  reference strictly better than every strategy and random plan, found only among best_R/topR: 3/24
+  alt B=6 without clusters [2, 10] (47.0% of risk):
+    Random             74.7%
+    Local rule         80.2%
+    Centrality         70.2%
+    Birnbaum           27.6%
+    Fussell–Vesely     27.7%
+    Static ranking     27.7%
+    Greedy             27.7%
+    Exhaustive by (1)  27.6%
+=== Holm over 42 pre-defined tests
+  small B=2 fv vs random: nonzero 29, p 1.2e-07, Holm 5e-06
+  small B=2 naive vs random: nonzero 29, p 0.98, Holm 1
+  small B=2 central vs random: nonzero 29, p 0.0069, Holm 0.22
+  small B=2 birnbaum vs fv: nonzero 0, p 1, Holm 1
+  small B=2 greedy vs fv: nonzero 1, p 0.32, Holm 1
+  small B=2 best_R vs greedy: nonzero 0, p 1, Holm 1
+  small B=2 best_R vs fv: nonzero 1, p 0.32, Holm 1
+  small B=4 fv vs random: nonzero 29, p 2e-07, Holm 7.8e-06
+  small B=4 naive vs random: nonzero 29, p 0.0025, Holm 0.089
+  small B=4 central vs random: nonzero 29, p 0.31, Holm 1
+  small B=4 birnbaum vs fv: nonzero 0, p 1, Holm 1
+  small B=4 greedy vs fv: nonzero 7, p 0.018, Holm 0.5
+  small B=4 best_R vs greedy: nonzero 5, p 0.043, Holm 1
+  small B=4 best_R vs fv: nonzero 12, p 0.0022, Holm 0.08
+  small B=6 fv vs random: nonzero 29, p 4.7e-06, Holm 0.00017
+  small B=6 naive vs random: nonzero 29, p 0.031, Holm 0.8
+  small B=6 central vs random: nonzero 29, p 0.003, Holm 0.1
+  small B=6 birnbaum vs fv: nonzero 3, p 0.11, Holm 1
+  small B=6 greedy vs fv: nonzero 14, p 0.25, Holm 1
+  small B=6 best_R vs greedy: nonzero 9, p 0.011, Holm 0.32
+  small B=6 best_R vs fv: nonzero 10, p 0.0069, Holm 0.22
+  alt B=2 fv vs random: nonzero 24, p 1.2e-07, Holm 5e-06
+  alt B=2 naive vs random: nonzero 24, p 0.81, Holm 1
+  alt B=2 central vs random: nonzero 24, p 0.021, Holm 0.57
+  alt B=2 birnbaum vs fv: nonzero 0, p 1, Holm 1
+  alt B=2 greedy vs fv: nonzero 1, p 0.32, Holm 1
+  alt B=2 best_R vs greedy: nonzero 0, p 1, Holm 1
+  alt B=2 best_R vs fv: nonzero 1, p 0.32, Holm 1
+  alt B=4 fv vs random: nonzero 24, p 1.2e-07, Holm 5e-06
+  alt B=4 naive vs random: nonzero 24, p 0.0053, Holm 0.18
+  alt B=4 central vs random: nonzero 24, p 0.49, Holm 1
+  alt B=4 birnbaum vs fv: nonzero 1, p 0.32, Holm 1
+  alt B=4 greedy vs fv: nonzero 5, p 0.043, Holm 1
+  alt B=4 best_R vs greedy: nonzero 4, p 0.068, Holm 1
+  alt B=4 best_R vs fv: nonzero 9, p 0.0077, Holm 0.23
+  alt B=6 fv vs random: nonzero 24, p 1.2e-07, Holm 5e-06
+  alt B=6 naive vs random: nonzero 24, p 0.11, Holm 1
+  alt B=6 central vs random: nonzero 24, p 0.99, Holm 1
+  alt B=6 birnbaum vs fv: nonzero 1, p 0.32, Holm 1
+  alt B=6 greedy vs fv: nonzero 4, p 0.72, Holm 1
+  alt B=6 best_R vs greedy: nonzero 4, p 0.068, Holm 1
+  alt B=6 best_R vs fv: nonzero 5, p 0.043, Holm 1

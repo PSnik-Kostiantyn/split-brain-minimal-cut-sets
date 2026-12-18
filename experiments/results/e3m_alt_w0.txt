@@ -1,0 +1,40 @@
+alt cluster 1 B=2 plans 22: none 1302 naive 1272 central 792 fv 792 birnbaum 792 static 792 greedy 792 best_R 792 rand~1091 best central 792
+alt cluster 1 B=4 plans 92: none 1302 naive 1244 central 813 fv 106 birnbaum 106 static 106 greedy 106 best_R 62 rand~932 best topR1 58
+alt cluster 1 B=6 plans 284: none 1302 naive 1248 central 823 fv 35 birnbaum 35 static 35 greedy 35 best_R 35 rand~724 best fv 35
+  1685 s
+alt cluster 4 B=2 plans 22: none 22792 naive 24038 central 19973 fv 19973 birnbaum 19973 static 19973 greedy 19973 best_R 19973 rand~22242 best central 19973
+alt cluster 4 B=4 plans 85: none 22792 naive 22156 central 20622 fv 3728 birnbaum 3728 static 3728 greedy 3728 best_R 3728 rand~20407 best topR1 3704
+alt cluster 4 B=6 plans 238: none 22792 naive 20954 central 21261 fv 2532 birnbaum 2532 static 2532 greedy 2532 best_R 2532 rand~16610 best fv 2532
+  2610 s
+alt cluster 7 B=2 plans 16: none 1540 naive 1629 central 1628 fv 1540 birnbaum 1540 static 1540 greedy 1540 best_R 1540 rand~1614 best fv 1540
+alt cluster 7 B=4 plans 55: none 1540 naive 974 central 1679 fv 816 birnbaum 816 static 816 greedy 816 best_R 816 rand~1318 best fv 816
+alt cluster 7 B=6 plans 142: none 1540 naive 1024 central 1725 fv 503 birnbaum 503 static 503 greedy 503 best_R 503 rand~1292 best fv 503
+  2824 s
+alt cluster 10 B=2 plans 22: none 132934 naive 112105 central 112120 fv 86837 birnbaum 86837 static 86837 greedy 86837 best_R 86837 rand~119406 best fv 86837
+alt cluster 10 B=4 plans 78: none 132934 naive 136635 central 89389 fv 86837 birnbaum 86837 static 86837 greedy 86837 best_R 86837 rand~111522 best fv 86837
+alt cluster 10 B=6 plans 193: none 132934 naive 89392 central 91992 fv 70398 birnbaum 70398 static 70398 greedy 70398 best_R 70398 rand~101001 best fv 70398
+  3253 s
+alt cluster 13 B=2 plans 16: none 0 naive 0 central 0 fv 0 birnbaum 0 static 0 greedy 0 best_R 0 rand~0 best naive 0
+alt cluster 13 B=4 plans 37: none 0 naive 0 central 0 fv 0 birnbaum 0 static 0 greedy 0 best_R 0 rand~0 best naive 0
+alt cluster 13 B=6 plans 58: none 0 naive 0 central 0 fv 0 birnbaum 0 static 0 greedy 0 best_R 0 rand~0 best naive 0
+  3341 s
+alt cluster 16 B=2 plans 16: none 435 naive 448 central 451 fv 182 birnbaum 182 static 182 greedy 182 best_R 182 rand~360 best fv 182
+alt cluster 16 B=4 plans 49: none 435 naive 435 central 191 fv 182 birnbaum 182 static 182 greedy 182 best_R 182 rand~359 best fv 182
+alt cluster 16 B=6 plans 113: none 435 naive 465 central 191 fv 182 birnbaum 182 static 182 greedy 182 best_R 182 rand~295 best fv 182
+  3547 s
+alt cluster 19 B=2 plans 29: none 4241 naive 3928 central 3918 fv 3199 birnbaum 3199 static 3199 greedy 3199 best_R 3199 rand~3814 best topR1 3182
+alt cluster 19 B=4 plans 131: none 4241 naive 2848 central 2786 fv 1936 birnbaum 1936 static 1936 greedy 1936 best_R 1936 rand~3248 best fv 1936
+alt cluster 19 B=6 plans 389: none 4241 naive 2468 central 2832 fv 1505 birnbaum 1372 static 1505 greedy 1469 best_R 1372 rand~2857 best birnbaum 1372
+  18212 s
+alt cluster 22 B=2 plans 29: none 478 naive 323 central 355 fv 299 birnbaum 299 static 299 greedy 304 best_R 304 rand~410 best fv 299
+alt cluster 22 B=4 plans 147: none 478 naive 321 central 279 fv 207 birnbaum 207 static 207 greedy 207 best_R 207 rand~331 best fv 207
+alt cluster 22 B=6 plans 526: none 478 naive 234 central 209 fv 163 birnbaum 163 static 163 greedy 207 best_R 127 rand~268 best best_R 127
+  21673 s
+alt cluster 25 B=2 plans 22: none 1801 naive 1854 central 1903 fv 1345 birnbaum 1345 static 1345 greedy 1345 best_R 1345 rand~1763 best fv 1345
+alt cluster 25 B=4 plans 85: none 1801 naive 1854 central 1474 fv 20 birnbaum 20 static 20 greedy 20 best_R 20 rand~1272 best fv 20
+alt cluster 25 B=6 plans 238: none 1801 naive 1906 central 22 fv 20 birnbaum 20 static 20 greedy 20 best_R 20 rand~1255 best fv 20
+  22167 s
+alt cluster 28 B=2 plans 22: none 66849 naive 69153 central 40830 fv 40302 birnbaum 40302 static 40302 greedy 40302 best_R 40302 rand~58485 best fv 40302
+alt cluster 28 B=4 plans 85: none 66849 naive 66796 central 41684 fv 22637 birnbaum 22637 static 22637 greedy 22637 best_R 22637 rand~57994 best fv 22637
+alt cluster 28 B=6 plans 238: none 66849 naive 68490 central 41418 fv 21897 birnbaum 21897 static 21897 greedy 21897 best_R 21897 rand~45503 best fv 21897
+  22830 s

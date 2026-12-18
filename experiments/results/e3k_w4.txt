@@ -1,0 +1,30 @@
+кластер 9 s=1.0 B=2: greedy 0.5391, fv 0.5391, static 0.5391, best_R 0.5391
+кластер 9 s=1.0 B=4: greedy 0.4633, fv 0.4633, static 0.4633, best_R 0.4633
+кластер 9 s=1.0 B=6: greedy 0.2977, fv 0.2977, static 0.2977, best_R 0.2977
+кластер 9 s=0.1 B=2: greedy 0.5259, fv 0.5259, static 0.5259, best_R 0.5259
+кластер 9 s=0.1 B=4: greedy 0.4524, fv 0.4524, static 0.4524, best_R 0.4524
+кластер 9 s=0.1 B=6: greedy 0.2822, fv 0.2822, static 0.2822, best_R 0.2822
+кластер 9 s=0.01 B=2: greedy 0.5245, fv 0.5245, static 0.5245, best_R 0.5245
+кластер 9 s=0.01 B=4: greedy 0.4513, fv 0.4513, static 0.4513, best_R 0.4513
+кластер 9 s=0.01 B=6: greedy 0.2807, fv 0.2807, static 0.2807, best_R 0.2807
+  110 с
+кластер 18 s=1.0 B=2: greedy 0.5886, fv 0.5886, static 0.5886, best_R 0.5886
+кластер 18 s=1.0 B=4: greedy 0.0180, fv 0.0180, static 0.0180, best_R 0.0180
+кластер 18 s=1.0 B=6: greedy 0.0139, fv 0.0139, static 0.0139, best_R 0.0139
+кластер 18 s=0.1 B=2: greedy 0.5732, fv 0.5732, static 0.5732, best_R 0.5732
+кластер 18 s=0.1 B=4: greedy 0.0019, fv 0.0019, static 0.0019, best_R 0.0019
+кластер 18 s=0.1 B=6: greedy 0.0014, fv 0.0014, static 0.0014, best_R 0.0014
+кластер 18 s=0.01 B=2: greedy 0.5716, fv 0.5716, static 0.5716, best_R 0.5716
+кластер 18 s=0.01 B=4: greedy 0.0002, fv 0.0002, static 0.0002, best_R 0.0002
+кластер 18 s=0.01 B=6: greedy 0.0001, fv 0.0001, static 0.0001, best_R 0.0001
+  602 с
+кластер 27 s=1.0 B=2: greedy 0.6533, fv 0.6533, static 0.6533, best_R 0.6533
+кластер 27 s=1.0 B=4: greedy 0.4199, fv 0.5276, static 0.5276, best_R 0.4199
+кластер 27 s=1.0 B=6: greedy 0.3558, fv 0.3531, static 0.3531, best_R 0.3531
+кластер 27 s=0.1 B=2: greedy 0.6413, fv 0.6413, static 0.6413, best_R 0.6413
+кластер 27 s=0.1 B=4: greedy 0.4020, fv 0.5208, static 0.5208, best_R 0.4020
+кластер 27 s=0.1 B=6: greedy 0.3416, fv 0.3413, static 0.3413, best_R 0.3413
+кластер 27 s=0.01 B=2: greedy 0.6401, fv 0.6401, static 0.6401, best_R 0.6401
+кластер 27 s=0.01 B=4: greedy 0.4002, fv 0.5201, static 0.5201, best_R 0.4002
+кластер 27 s=0.01 B=6: greedy 0.3402, fv 0.3401, static 0.3401, best_R 0.3401
+  713 с

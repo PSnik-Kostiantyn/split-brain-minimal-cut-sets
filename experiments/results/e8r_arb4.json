@@ -1,0 +1,66 @@
+{
+ "name": "arbiter (2 of 3 votes)",
+ "K": 4,
+ "split_sets": 0,
+ "split_by_size": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0
+ },
+ "split_risk": 0.0,
+ "split_per_year": 0.0,
+ "split_mean_h": null,
+ "noctl_sets": 1076,
+ "noctl_by_size": {
+  "1": 0,
+  "2": 0,
+  "3": 42,
+  "4": 1034
+ },
+ "noctl_risk": 1.5229892660000214e-07,
+ "noctl_per_year": 0.000309682026779386,
+ "noctl_mean_h": 4.308091789797166,
+ "noctl_top": [
+  [
+   2e-08,
+   [
+    "leased channel main CC-arbiter site",
+    "host scada1 (backup CC)",
+    "host scada2 (backup CC)"
+   ]
+  ],
+  [
+   2e-08,
+   [
+    "leased channel backup CC-arbiter site",
+    "host scada1 (main CC)",
+    "host scada2 (main CC)"
+   ]
+  ],
+  [
+   1.2e-08,
+   [
+    "host scada1 (main CC)",
+    "host scada2 (main CC)",
+    "host arb (arbiter site)"
+   ]
+  ],
+  [
+   1.2e-08,
+   [
+    "host scada1 (backup CC)",
+    "host scada2 (backup CC)",
+    "host arb (arbiter site)"
+   ]
+  ],
+  [
+   8e-09,
+   [
+    "host scada1 (main CC)",
+    "host scada2 (main CC)",
+    "host hmi1 (backup CC)"
+   ]
+  ]
+ ]
+}

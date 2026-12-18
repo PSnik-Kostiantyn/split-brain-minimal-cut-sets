@@ -1,0 +1,16 @@
+P_OUT=0.12
+samples=3000 nodes 6-14 mean 9.7
+d_E {1: 8.7, 2: 13.8, 3: 17.0, 4: 60.5}
+d_L {1: 19.5, 2: 14.8, 3: 0.0, 4: 65.7}
+d_S {1: 3.3, 2: 1.1, 3: 0.2, 4: 95.3}
+spearman dE~dL 0.569
+spearman dE~dS 0.29
+share dE>=2: 91.3%
+  of them split by 1 channel failure (dL=1): 13.5%
+  of them split by 1 server failure (dS=1): 1.4%
+  of them dL=1 or dS=1: 13.9%
+dE>=3 share: 77.5%, of them dL=1 or dS=1: 8.4%
+dE>=4 share: 60.5%, of them dL=1 or dS=1: 4.1%
+n_dc=2: samples=825, dE>=2 with dL=1 or dS=1: 16.4% (n=762), mean dE=3.42
+n_dc=3: samples=2175, dE>=2 with dL=1 or dS=1: 12.9% (n=1976), mean dE=3.25
+min infra distance < dE: 24.1%

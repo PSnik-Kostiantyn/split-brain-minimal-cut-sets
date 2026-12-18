@@ -1,0 +1,18 @@
+кластер 3 s=1.0 B=2: greedy 0.5545, fv 0.5545, static 0.5545, best_R 0.5545
+кластер 3 s=1.0 B=4: greedy 0.3067, fv 0.3197, static 0.3197, best_R 0.3067
+кластер 3 s=1.0 B=6: greedy 0.2873, fv 0.2827, static 0.2827, best_R 0.1057
+кластер 3 s=0.1 B=2: greedy 0.5696, fv 0.5696, static 0.5696, best_R 0.5696
+кластер 3 s=0.1 B=4: greedy 0.2880, fv 0.2894, static 0.2894, best_R 0.2880
+кластер 3 s=0.1 B=6: greedy 0.2859, fv 0.2854, static 0.2854, best_R 0.0115
+кластер 3 s=0.01 B=2: greedy 0.5712, fv 0.5712, static 0.5712, best_R 0.5712
+кластер 3 s=0.01 B=4: greedy 0.2859, fv 0.2861, static 0.2861, best_R 0.2859
+кластер 3 s=0.01 B=6: greedy 0.2857, fv 0.2857, static 0.2857, best_R 0.0012
+  463 с
+Traceback (most recent call last):
+  File "experiments/e3k_qscale.py", line 67, in <module>
+    main(int(sys.argv[1]), int(sys.argv[2]))
+  File "experiments/e3k_qscale.py", line 59, in main
+    print(f"кластер {k} s={s} B={B}: " + ", ".join(f"{n} {R(p)/base:.4f}" for n, p in plans.items()), flush=True)
+  File "experiments/e3k_qscale.py", line 59, in <genexpr>
+    print(f"кластер {k} s={s} B={B}: " + ", ".join(f"{n} {R(p)/base:.4f}" for n, p in plans.items()), flush=True)
+ZeroDivisionError: float division by zero

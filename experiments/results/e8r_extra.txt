@@ -1,0 +1,260 @@
+{
+ "name": "base",
+ "K": 3,
+ "split_sets": 46,
+ "split_by_size": {
+  "1": 0,
+  "2": 0,
+  "3": 46
+ },
+ "split_risk": 4.112500000000002e-07,
+ "split_per_year": 0.001316021538461539,
+ "split_mean_h": 2.7374551971326166,
+ "noctl_sets": 20,
+ "noctl_by_size": {
+  "1": 0,
+  "2": 0,
+  "3": 20
+ },
+ "noctl_risk": 3.140000000000001e-08,
+ "noctl_per_year": 6.266320000000001e-05,
+ "noctl_mean_h": 4.389561975768873,
+ "noctl_top": [
+  [
+   8e-09,
+   [
+    "host scada1 (main CC)",
+    "host scada2 (main CC)",
+    "host hmi1 (backup CC)"
+   ]
+  ],
+  [
+   8e-09,
+   [
+    "host hmi1 (main CC)",
+    "host hmi2 (main CC)",
+    "host hmi1 (backup CC)"
+   ]
+  ],
+  [
+   2e-09,
+   [
+    "host scada1 (main CC)",
+    "host scada2 (main CC)",
+    "feed 1 (backup CC)"
+   ]
+  ],
+  [
+   2e-09,
+   [
+    "host scada1 (main CC)",
+    "feed 2 (main CC)",
+    "host hmi1 (backup CC)"
+   ]
+  ],
+  [
+   2e-09,
+   [
+    "feed 1 (main CC)",
+    "host scada2 (main CC)",
+    "host hmi1 (backup CC)"
+   ]
+  ]
+ ]
+}
+{
+ "name": "base",
+ "K": 4,
+ "split_sets": 862,
+ "split_by_size": {
+  "1": 0,
+  "2": 0,
+  "3": 46,
+  "4": 816
+ },
+ "split_risk": 4.1295556249999514e-07,
+ "split_per_year": 0.0013290030329999982,
+ "split_mean_h": 2.721958218059208,
+ "noctl_sets": 829,
+ "noctl_by_size": {
+  "1": 0,
+  "2": 0,
+  "3": 20,
+  "4": 809
+ },
+ "noctl_risk": 3.616689659999996e-08,
+ "noctl_per_year": 7.581418680323144e-05,
+ "noctl_mean_h": 4.178927817801188,
+ "noctl_top": [
+  [
+   8e-09,
+   [
+    "host scada1 (main CC)",
+    "host scada2 (main CC)",
+    "host hmi1 (backup CC)"
+   ]
+  ],
+  [
+   8e-09,
+   [
+    "host hmi1 (main CC)",
+    "host hmi2 (main CC)",
+    "host hmi1 (backup CC)"
+   ]
+  ],
+  [
+   2e-09,
+   [
+    "host scada1 (main CC)",
+    "host scada2 (main CC)",
+    "feed 1 (backup CC)"
+   ]
+  ],
+  [
+   2e-09,
+   [
+    "host scada1 (main CC)",
+    "feed 2 (main CC)",
+    "host hmi1 (backup CC)"
+   ]
+  ],
+  [
+   2e-09,
+   [
+    "feed 1 (main CC)",
+    "host scada2 (main CC)",
+    "host hmi1 (backup CC)"
+   ]
+  ]
+ ]
+}
+{
+ "name": "second carrier",
+ "K": 4,
+ "split_sets": 772,
+ "split_by_size": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 772
+ },
+ "split_risk": 3.4205625000000103e-09,
+ "split_per_year": 1.6812717038461526e-05,
+ "split_mean_h": 1.7822299293714876,
+ "noctl_sets": 803,
+ "noctl_by_size": {
+  "1": 0,
+  "2": 0,
+  "3": 20,
+  "4": 783
+ },
+ "noctl_risk": 3.578077159999995e-08,
+ "noctl_per_year": 7.477279968784686e-05,
+ "noctl_mean_h": 4.191892780857639,
+ "noctl_top": [
+  [
+   8e-09,
+   [
+    "host scada1 (main CC)",
+    "host scada2 (main CC)",
+    "host hmi1 (backup CC)"
+   ]
+  ],
+  [
+   8e-09,
+   [
+    "host hmi1 (main CC)",
+    "host hmi2 (main CC)",
+    "host hmi1 (backup CC)"
+   ]
+  ],
+  [
+   2e-09,
+   [
+    "host scada1 (main CC)",
+    "host scada2 (main CC)",
+    "feed 1 (backup CC)"
+   ]
+  ],
+  [
+   2e-09,
+   [
+    "host scada1 (main CC)",
+    "feed 2 (main CC)",
+    "host hmi1 (backup CC)"
+   ]
+  ],
+  [
+   2e-09,
+   [
+    "feed 1 (main CC)",
+    "host scada2 (main CC)",
+    "host hmi1 (backup CC)"
+   ]
+  ]
+ ]
+}
+{
+ "name": "arbiter (2 of 3 votes)",
+ "K": 3,
+ "split_sets": 0,
+ "split_by_size": {
+  "1": 0,
+  "2": 0,
+  "3": 0
+ },
+ "split_risk": 0.0,
+ "split_per_year": 0.0,
+ "split_mean_h": null,
+ "noctl_sets": 42,
+ "noctl_by_size": {
+  "1": 0,
+  "2": 0,
+  "3": 42
+ },
+ "noctl_risk": 1.43375e-07,
+ "noctl_per_year": 0.0002826649846153846,
+ "noctl_mean_h": 4.443298846190522,
+ "noctl_top": [
+  [
+   2e-08,
+   [
+    "leased channel main CC-arbiter site",
+    "host scada1 (backup CC)",
+    "host scada2 (backup CC)"
+   ]
+  ],
+  [
+   2e-08,
+   [
+    "leased channel backup CC-arbiter site",
+    "host scada1 (main CC)",
+    "host scada2 (main CC)"
+   ]
+  ],
+  [
+   1.2e-08,
+   [
+    "host scada1 (main CC)",
+    "host scada2 (main CC)",
+    "host arb (arbiter site)"
+   ]
+  ],
+  [
+   1.2e-08,
+   [
+    "host scada1 (backup CC)",
+    "host scada2 (backup CC)",
+    "host arb (arbiter site)"
+   ]
+  ],
+  [
+   8e-09,
+   [
+    "host scada1 (main CC)",
+    "host scada2 (main CC)",
+    "host hmi1 (backup CC)"
+   ]
+  ]
+ ]
+}

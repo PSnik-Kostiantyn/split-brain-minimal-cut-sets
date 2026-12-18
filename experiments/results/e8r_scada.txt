@@ -1,0 +1,2610 @@
+{
+ "Q": {
+  "edge_lan": 0.0001,
+  "edge_wan": 0.0005,
+  "channel_leased": 0.005,
+  "channel_fibre": 0.001,
+  "server": 0.002,
+  "server_ps": 0.003,
+  "power": 0.0005,
+  "power_ps": 0.001
+ },
+ "param_src": "author assumptions, same as e8_scada.py",
+ "base": {
+  "name": "base",
+  "units": 66,
+  "nodes": 19,
+  "split_mcs": 46,
+  "split_by_size": {
+   "1": 0,
+   "2": 0,
+   "3": 46
+  },
+  "split_risk": 4.112500000000002e-07,
+  "split_top": [
+   [
+    4.5e-08,
+    [
+     "leased channel main CC-backup CC",
+     "host sw (S1)",
+     "host sw (S3)"
+    ]
+   ],
+   [
+    4.5e-08,
+    [
+     "leased channel main CC-backup CC",
+     "host sw (S2)",
+     "host sw (S4)"
+    ]
+   ],
+   [
+    1.5000000000000002e-08,
+    [
+     "leased channel main CC-backup CC",
+     "fibre main CC-S1",
+     "host sw (S3)"
+    ]
+   ],
+   [
+    1.5000000000000002e-08,
+    [
+     "leased channel main CC-backup CC",
+     "fibre main CC-S4",
+     "host sw (S2)"
+    ]
+   ],
+   [
+    1.5000000000000002e-08,
+    [
+     "leased channel main CC-backup CC",
+     "fibre backup CC-S2",
+     "host sw (S4)"
+    ]
+   ],
+   [
+    1.5000000000000002e-08,
+    [
+     "leased channel main CC-backup CC",
+     "fibre backup CC-S3",
+     "host sw (S1)"
+    ]
+   ],
+   [
+    1.5000000000000002e-08,
+    [
+     "leased channel main CC-backup CC",
+     "fibre S1-S2",
+     "host sw (S3)"
+    ]
+   ],
+   [
+    1.5000000000000002e-08,
+    [
+     "leased channel main CC-backup CC",
+     "fibre S1-S2",
+     "host sw (S4)"
+    ]
+   ]
+  ],
+  "noctl_mcs": 20,
+  "noctl_by_size": {
+   "1": 0,
+   "2": 0,
+   "3": 20
+  },
+  "noctl_risk": 3.140000000000001e-08,
+  "noctl_top": [
+   [
+    8e-09,
+    [
+     "host scada1 (main CC)",
+     "host scada2 (main CC)",
+     "host hmi1 (backup CC)"
+    ]
+   ],
+   [
+    8e-09,
+    [
+     "host hmi1 (main CC)",
+     "host hmi2 (main CC)",
+     "host hmi1 (backup CC)"
+    ]
+   ],
+   [
+    2e-09,
+    [
+     "host scada1 (main CC)",
+     "host scada2 (main CC)",
+     "feed 1 (backup CC)"
+    ]
+   ],
+   [
+    2e-09,
+    [
+     "host scada1 (main CC)",
+     "feed 2 (main CC)",
+     "host hmi1 (backup CC)"
+    ]
+   ],
+   [
+    2e-09,
+    [
+     "feed 1 (main CC)",
+     "host scada2 (main CC)",
+     "host hmi1 (backup CC)"
+    ]
+   ],
+   [
+    2e-09,
+    [
+     "feed 1 (main CC)",
+     "host hmi2 (main CC)",
+     "host hmi1 (backup CC)"
+    ]
+   ]
+  ]
+ },
+ "arbiter": {
+  "name": "arbiter",
+  "units": 74,
+  "nodes": 20,
+  "split_mcs": 0,
+  "split_by_size": {
+   "1": 0,
+   "2": 0,
+   "3": 0
+  },
+  "split_risk": 0.0,
+  "split_top": [],
+  "noctl_mcs": 39,
+  "noctl_by_size": {
+   "1": 2,
+   "2": 1,
+   "3": 36
+  },
+  "noctl_risk": 0.004025120874999999,
+  "noctl_top": [
+   [
+    0.003,
+    [
+     "host arb (arbiter site)"
+    ]
+   ],
+   [
+    0.001,
+    [
+     "feed 1 (arbiter site)"
+    ]
+   ],
+   [
+    2.5e-05,
+    [
+     "leased channel main CC-arbiter site",
+     "leased channel backup CC-arbiter site"
+    ]
+   ],
+   [
+    2e-08,
+    [
+     "leased channel main CC-arbiter site",
+     "host scada1 (backup CC)",
+     "host scada2 (backup CC)"
+    ]
+   ],
+   [
+    2e-08,
+    [
+     "leased channel backup CC-arbiter site",
+     "host scada1 (main CC)",
+     "host scada2 (main CC)"
+    ]
+   ],
+   [
+    8e-09,
+    [
+     "host scada1 (main CC)",
+     "host scada2 (main CC)",
+     "host hmi1 (backup CC)"
+    ]
+   ]
+  ]
+ },
+ "mc_x10": {
+  "split_sum": 0.0004112500000000001,
+  "split_mc": 0.00038,
+  "noctl_sum": 3.1400000000000004e-05,
+  "noctl_mc": 3.5e-05,
+  "samples": 200000
+ },
+ "all_plans": [
+  [
+   4.112500000000002e-07,
+   3.140000000000001e-08,
+   [],
+   0
+  ],
+  [
+   0.0,
+   3.140000000000001e-08,
+   [
+    "second channel (0, 1)"
+   ],
+   3
+  ],
+  [
+   3.787500000000002e-07,
+   3.140000000000001e-08,
+   [
+    "second channel (0, 2)"
+   ],
+   3
+  ],
+  [
+   3.787500000000002e-07,
+   3.140000000000001e-08,
+   [
+    "second channel (0, 5)"
+   ],
+   3
+  ],
+  [
+   3.787500000000002e-07,
+   3.140000000000001e-08,
+   [
+    "second channel (1, 3)"
+   ],
+   3
+  ],
+  [
+   3.787500000000002e-07,
+   3.140000000000001e-08,
+   [
+    "second channel (1, 4)"
+   ],
+   3
+  ],
+  [
+   3.5375000000000016e-07,
+   3.140000000000001e-08,
+   [
+    "second channel (2, 3)"
+   ],
+   3
+  ],
+  [
+   3.5375000000000016e-07,
+   3.140000000000001e-08,
+   [
+    "second channel (4, 5)"
+   ],
+   3
+  ],
+  [
+   3.7875000000000013e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (2, 'sw')"
+   ],
+   1
+  ],
+  [
+   4.112500000000002e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (2, 'gw')"
+   ],
+   1
+  ],
+  [
+   3.7875000000000013e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (3, 'sw')"
+   ],
+   1
+  ],
+  [
+   4.112500000000002e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (3, 'gw')"
+   ],
+   1
+  ],
+  [
+   3.787500000000002e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (4, 'sw')"
+   ],
+   1
+  ],
+  [
+   4.112500000000002e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (4, 'gw')"
+   ],
+   1
+  ],
+  [
+   3.787500000000002e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (5, 'sw')"
+   ],
+   1
+  ],
+  [
+   4.112500000000002e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (5, 'gw')"
+   ],
+   1
+  ],
+  [
+   0.0,
+   3.140000000000001e-08,
+   [
+    "second channel (0, 1)",
+    "second feed (2, 'sw')"
+   ],
+   4
+  ],
+  [
+   0.0,
+   3.140000000000001e-08,
+   [
+    "second channel (0, 1)",
+    "second feed (2, 'gw')"
+   ],
+   4
+  ],
+  [
+   0.0,
+   3.140000000000001e-08,
+   [
+    "second channel (0, 1)",
+    "second feed (3, 'sw')"
+   ],
+   4
+  ],
+  [
+   0.0,
+   3.140000000000001e-08,
+   [
+    "second channel (0, 1)",
+    "second feed (3, 'gw')"
+   ],
+   4
+  ],
+  [
+   0.0,
+   3.140000000000001e-08,
+   [
+    "second channel (0, 1)",
+    "second feed (4, 'sw')"
+   ],
+   4
+  ],
+  [
+   0.0,
+   3.140000000000001e-08,
+   [
+    "second channel (0, 1)",
+    "second feed (4, 'gw')"
+   ],
+   4
+  ],
+  [
+   0.0,
+   3.140000000000001e-08,
+   [
+    "second channel (0, 1)",
+    "second feed (5, 'sw')"
+   ],
+   4
+  ],
+  [
+   0.0,
+   3.140000000000001e-08,
+   [
+    "second channel (0, 1)",
+    "second feed (5, 'gw')"
+   ],
+   4
+  ],
+  [
+   3.462500000000001e-07,
+   3.140000000000001e-08,
+   [
+    "second channel (0, 2)",
+    "second feed (2, 'sw')"
+   ],
+   4
+  ],
+  [
+   3.787500000000002e-07,
+   3.140000000000001e-08,
+   [
+    "second channel (0, 2)",
+    "second feed (2, 'gw')"
+   ],
+   4
+  ],
+  [
+   3.462500000000001e-07,
+   3.140000000000001e-08,
+   [
+    "second channel (0, 2)",
+    "second feed (3, 'sw')"
+   ],
+   4
+  ],
+  [
+   3.787500000000002e-07,
+   3.140000000000001e-08,
+   [
+    "second channel (0, 2)",
+    "second feed (3, 'gw')"
+   ],
+   4
+  ],
+  [
+   3.512500000000002e-07,
+   3.140000000000001e-08,
+   [
+    "second channel (0, 2)",
+    "second feed (4, 'sw')"
+   ],
+   4
+  ],
+  [
+   3.787500000000002e-07,
+   3.140000000000001e-08,
+   [
+    "second channel (0, 2)",
+    "second feed (4, 'gw')"
+   ],
+   4
+  ],
+  [
+   3.462500000000002e-07,
+   3.140000000000001e-08,
+   [
+    "second channel (0, 2)",
+    "second feed (5, 'sw')"
+   ],
+   4
+  ],
+  [
+   3.787500000000002e-07,
+   3.140000000000001e-08,
+   [
+    "second channel (0, 2)",
+    "second feed (5, 'gw')"
+   ],
+   4
+  ],
+  [
+   3.462500000000001e-07,
+   3.140000000000001e-08,
+   [
+    "second channel (0, 5)",
+    "second feed (2, 'sw')"
+   ],
+   4
+  ],
+  [
+   3.787500000000002e-07,
+   3.140000000000001e-08,
+   [
+    "second channel (0, 5)",
+    "second feed (2, 'gw')"
+   ],
+   4
+  ],
+  [
+   3.5125000000000013e-07,
+   3.140000000000001e-08,
+   [
+    "second channel (0, 5)",
+    "second feed (3, 'sw')"
+   ],
+   4
+  ],
+  [
+   3.787500000000002e-07,
+   3.140000000000001e-08,
+   [
+    "second channel (0, 5)",
+    "second feed (3, 'gw')"
+   ],
+   4
+  ],
+  [
+   3.462500000000002e-07,
+   3.140000000000001e-08,
+   [
+    "second channel (0, 5)",
+    "second feed (4, 'sw')"
+   ],
+   4
+  ],
+  [
+   3.787500000000002e-07,
+   3.140000000000001e-08,
+   [
+    "second channel (0, 5)",
+    "second feed (4, 'gw')"
+   ],
+   4
+  ],
+  [
+   3.462500000000002e-07,
+   3.140000000000001e-08,
+   [
+    "second channel (0, 5)",
+    "second feed (5, 'sw')"
+   ],
+   4
+  ],
+  [
+   3.787500000000002e-07,
+   3.140000000000001e-08,
+   [
+    "second channel (0, 5)",
+    "second feed (5, 'gw')"
+   ],
+   4
+  ],
+  [
+   3.462500000000001e-07,
+   3.140000000000001e-08,
+   [
+    "second channel (1, 3)",
+    "second feed (2, 'sw')"
+   ],
+   4
+  ],
+  [
+   3.787500000000002e-07,
+   3.140000000000001e-08,
+   [
+    "second channel (1, 3)",
+    "second feed (2, 'gw')"
+   ],
+   4
+  ],
+  [
+   3.462500000000001e-07,
+   3.140000000000001e-08,
+   [
+    "second channel (1, 3)",
+    "second feed (3, 'sw')"
+   ],
+   4
+  ],
+  [
+   3.787500000000002e-07,
+   3.140000000000001e-08,
+   [
+    "second channel (1, 3)",
+    "second feed (3, 'gw')"
+   ],
+   4
+  ],
+  [
+   3.462500000000002e-07,
+   3.140000000000001e-08,
+   [
+    "second channel (1, 3)",
+    "second feed (4, 'sw')"
+   ],
+   4
+  ],
+  [
+   3.787500000000002e-07,
+   3.140000000000001e-08,
+   [
+    "second channel (1, 3)",
+    "second feed (4, 'gw')"
+   ],
+   4
+  ],
+  [
+   3.512500000000002e-07,
+   3.140000000000001e-08,
+   [
+    "second channel (1, 3)",
+    "second feed (5, 'sw')"
+   ],
+   4
+  ],
+  [
+   3.787500000000002e-07,
+   3.140000000000001e-08,
+   [
+    "second channel (1, 3)",
+    "second feed (5, 'gw')"
+   ],
+   4
+  ],
+  [
+   3.5125000000000013e-07,
+   3.140000000000001e-08,
+   [
+    "second channel (1, 4)",
+    "second feed (2, 'sw')"
+   ],
+   4
+  ],
+  [
+   3.787500000000002e-07,
+   3.140000000000001e-08,
+   [
+    "second channel (1, 4)",
+    "second feed (2, 'gw')"
+   ],
+   4
+  ],
+  [
+   3.462500000000001e-07,
+   3.140000000000001e-08,
+   [
+    "second channel (1, 4)",
+    "second feed (3, 'sw')"
+   ],
+   4
+  ],
+  [
+   3.787500000000002e-07,
+   3.140000000000001e-08,
+   [
+    "second channel (1, 4)",
+    "second feed (3, 'gw')"
+   ],
+   4
+  ],
+  [
+   3.462500000000002e-07,
+   3.140000000000001e-08,
+   [
+    "second channel (1, 4)",
+    "second feed (4, 'sw')"
+   ],
+   4
+  ],
+  [
+   3.787500000000002e-07,
+   3.140000000000001e-08,
+   [
+    "second channel (1, 4)",
+    "second feed (4, 'gw')"
+   ],
+   4
+  ],
+  [
+   3.462500000000002e-07,
+   3.140000000000001e-08,
+   [
+    "second channel (1, 4)",
+    "second feed (5, 'sw')"
+   ],
+   4
+  ],
+  [
+   3.787500000000002e-07,
+   3.140000000000001e-08,
+   [
+    "second channel (1, 4)",
+    "second feed (5, 'gw')"
+   ],
+   4
+  ],
+  [
+   3.212500000000001e-07,
+   3.140000000000001e-08,
+   [
+    "second channel (2, 3)",
+    "second feed (2, 'sw')"
+   ],
+   4
+  ],
+  [
+   3.5375000000000016e-07,
+   3.140000000000001e-08,
+   [
+    "second channel (2, 3)",
+    "second feed (2, 'gw')"
+   ],
+   4
+  ],
+  [
+   3.212500000000001e-07,
+   3.140000000000001e-08,
+   [
+    "second channel (2, 3)",
+    "second feed (3, 'sw')"
+   ],
+   4
+  ],
+  [
+   3.5375000000000016e-07,
+   3.140000000000001e-08,
+   [
+    "second channel (2, 3)",
+    "second feed (3, 'gw')"
+   ],
+   4
+  ],
+  [
+   3.262500000000001e-07,
+   3.140000000000001e-08,
+   [
+    "second channel (2, 3)",
+    "second feed (4, 'sw')"
+   ],
+   4
+  ],
+  [
+   3.5375000000000016e-07,
+   3.140000000000001e-08,
+   [
+    "second channel (2, 3)",
+    "second feed (4, 'gw')"
+   ],
+   4
+  ],
+  [
+   3.262500000000001e-07,
+   3.140000000000001e-08,
+   [
+    "second channel (2, 3)",
+    "second feed (5, 'sw')"
+   ],
+   4
+  ],
+  [
+   3.5375000000000016e-07,
+   3.140000000000001e-08,
+   [
+    "second channel (2, 3)",
+    "second feed (5, 'gw')"
+   ],
+   4
+  ],
+  [
+   3.262500000000001e-07,
+   3.140000000000001e-08,
+   [
+    "second channel (4, 5)",
+    "second feed (2, 'sw')"
+   ],
+   4
+  ],
+  [
+   3.5375000000000016e-07,
+   3.140000000000001e-08,
+   [
+    "second channel (4, 5)",
+    "second feed (2, 'gw')"
+   ],
+   4
+  ],
+  [
+   3.262500000000001e-07,
+   3.140000000000001e-08,
+   [
+    "second channel (4, 5)",
+    "second feed (3, 'sw')"
+   ],
+   4
+  ],
+  [
+   3.5375000000000016e-07,
+   3.140000000000001e-08,
+   [
+    "second channel (4, 5)",
+    "second feed (3, 'gw')"
+   ],
+   4
+  ],
+  [
+   3.212500000000001e-07,
+   3.140000000000001e-08,
+   [
+    "second channel (4, 5)",
+    "second feed (4, 'sw')"
+   ],
+   4
+  ],
+  [
+   3.5375000000000016e-07,
+   3.140000000000001e-08,
+   [
+    "second channel (4, 5)",
+    "second feed (4, 'gw')"
+   ],
+   4
+  ],
+  [
+   3.212500000000001e-07,
+   3.140000000000001e-08,
+   [
+    "second channel (4, 5)",
+    "second feed (5, 'sw')"
+   ],
+   4
+  ],
+  [
+   3.5375000000000016e-07,
+   3.140000000000001e-08,
+   [
+    "second channel (4, 5)",
+    "second feed (5, 'gw')"
+   ],
+   4
+  ],
+  [
+   3.7875000000000013e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (2, 'sw')",
+    "second feed (2, 'gw')"
+   ],
+   2
+  ],
+  [
+   3.462500000000001e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (2, 'sw')",
+    "second feed (3, 'sw')"
+   ],
+   2
+  ],
+  [
+   3.7875000000000013e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (2, 'sw')",
+    "second feed (3, 'gw')"
+   ],
+   2
+  ],
+  [
+   3.5125000000000013e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (2, 'sw')",
+    "second feed (4, 'sw')"
+   ],
+   2
+  ],
+  [
+   3.7875000000000013e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (2, 'sw')",
+    "second feed (4, 'gw')"
+   ],
+   2
+  ],
+  [
+   3.462500000000001e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (2, 'sw')",
+    "second feed (5, 'sw')"
+   ],
+   2
+  ],
+  [
+   3.7875000000000013e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (2, 'sw')",
+    "second feed (5, 'gw')"
+   ],
+   2
+  ],
+  [
+   3.7875000000000013e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (2, 'gw')",
+    "second feed (3, 'sw')"
+   ],
+   2
+  ],
+  [
+   4.112500000000002e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (2, 'gw')",
+    "second feed (3, 'gw')"
+   ],
+   2
+  ],
+  [
+   3.787500000000002e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (2, 'gw')",
+    "second feed (4, 'sw')"
+   ],
+   2
+  ],
+  [
+   4.112500000000002e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (2, 'gw')",
+    "second feed (4, 'gw')"
+   ],
+   2
+  ],
+  [
+   3.787500000000002e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (2, 'gw')",
+    "second feed (5, 'sw')"
+   ],
+   2
+  ],
+  [
+   4.112500000000002e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (2, 'gw')",
+    "second feed (5, 'gw')"
+   ],
+   2
+  ],
+  [
+   3.7875000000000013e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (3, 'sw')",
+    "second feed (3, 'gw')"
+   ],
+   2
+  ],
+  [
+   3.462500000000001e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (3, 'sw')",
+    "second feed (4, 'sw')"
+   ],
+   2
+  ],
+  [
+   3.7875000000000013e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (3, 'sw')",
+    "second feed (4, 'gw')"
+   ],
+   2
+  ],
+  [
+   3.5125000000000013e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (3, 'sw')",
+    "second feed (5, 'sw')"
+   ],
+   2
+  ],
+  [
+   3.7875000000000013e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (3, 'sw')",
+    "second feed (5, 'gw')"
+   ],
+   2
+  ],
+  [
+   3.787500000000002e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (3, 'gw')",
+    "second feed (4, 'sw')"
+   ],
+   2
+  ],
+  [
+   4.112500000000002e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (3, 'gw')",
+    "second feed (4, 'gw')"
+   ],
+   2
+  ],
+  [
+   3.787500000000002e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (3, 'gw')",
+    "second feed (5, 'sw')"
+   ],
+   2
+  ],
+  [
+   4.112500000000002e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (3, 'gw')",
+    "second feed (5, 'gw')"
+   ],
+   2
+  ],
+  [
+   3.787500000000002e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (4, 'sw')",
+    "second feed (4, 'gw')"
+   ],
+   2
+  ],
+  [
+   3.462500000000001e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (4, 'sw')",
+    "second feed (5, 'sw')"
+   ],
+   2
+  ],
+  [
+   3.787500000000002e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (4, 'sw')",
+    "second feed (5, 'gw')"
+   ],
+   2
+  ],
+  [
+   3.787500000000002e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (4, 'gw')",
+    "second feed (5, 'sw')"
+   ],
+   2
+  ],
+  [
+   4.112500000000002e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (4, 'gw')",
+    "second feed (5, 'gw')"
+   ],
+   2
+  ],
+  [
+   3.787500000000002e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (5, 'sw')",
+    "second feed (5, 'gw')"
+   ],
+   2
+  ],
+  [
+   3.462500000000001e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (2, 'sw')",
+    "second feed (2, 'gw')",
+    "second feed (3, 'sw')"
+   ],
+   3
+  ],
+  [
+   3.7875000000000013e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (2, 'sw')",
+    "second feed (2, 'gw')",
+    "second feed (3, 'gw')"
+   ],
+   3
+  ],
+  [
+   3.5125000000000013e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (2, 'sw')",
+    "second feed (2, 'gw')",
+    "second feed (4, 'sw')"
+   ],
+   3
+  ],
+  [
+   3.7875000000000013e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (2, 'sw')",
+    "second feed (2, 'gw')",
+    "second feed (4, 'gw')"
+   ],
+   3
+  ],
+  [
+   3.462500000000001e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (2, 'sw')",
+    "second feed (2, 'gw')",
+    "second feed (5, 'sw')"
+   ],
+   3
+  ],
+  [
+   3.7875000000000013e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (2, 'sw')",
+    "second feed (2, 'gw')",
+    "second feed (5, 'gw')"
+   ],
+   3
+  ],
+  [
+   3.462500000000001e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (2, 'sw')",
+    "second feed (3, 'sw')",
+    "second feed (3, 'gw')"
+   ],
+   3
+  ],
+  [
+   3.187500000000001e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (2, 'sw')",
+    "second feed (3, 'sw')",
+    "second feed (4, 'sw')"
+   ],
+   3
+  ],
+  [
+   3.462500000000001e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (2, 'sw')",
+    "second feed (3, 'sw')",
+    "second feed (4, 'gw')"
+   ],
+   3
+  ],
+  [
+   3.187500000000001e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (2, 'sw')",
+    "second feed (3, 'sw')",
+    "second feed (5, 'sw')"
+   ],
+   3
+  ],
+  [
+   3.462500000000001e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (2, 'sw')",
+    "second feed (3, 'sw')",
+    "second feed (5, 'gw')"
+   ],
+   3
+  ],
+  [
+   3.5125000000000013e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (2, 'sw')",
+    "second feed (3, 'gw')",
+    "second feed (4, 'sw')"
+   ],
+   3
+  ],
+  [
+   3.7875000000000013e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (2, 'sw')",
+    "second feed (3, 'gw')",
+    "second feed (4, 'gw')"
+   ],
+   3
+  ],
+  [
+   3.462500000000001e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (2, 'sw')",
+    "second feed (3, 'gw')",
+    "second feed (5, 'sw')"
+   ],
+   3
+  ],
+  [
+   3.7875000000000013e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (2, 'sw')",
+    "second feed (3, 'gw')",
+    "second feed (5, 'gw')"
+   ],
+   3
+  ],
+  [
+   3.5125000000000013e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (2, 'sw')",
+    "second feed (4, 'sw')",
+    "second feed (4, 'gw')"
+   ],
+   3
+  ],
+  [
+   3.1875000000000007e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (2, 'sw')",
+    "second feed (4, 'sw')",
+    "second feed (5, 'sw')"
+   ],
+   3
+  ],
+  [
+   3.5125000000000013e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (2, 'sw')",
+    "second feed (4, 'sw')",
+    "second feed (5, 'gw')"
+   ],
+   3
+  ],
+  [
+   3.462500000000001e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (2, 'sw')",
+    "second feed (4, 'gw')",
+    "second feed (5, 'sw')"
+   ],
+   3
+  ],
+  [
+   3.7875000000000013e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (2, 'sw')",
+    "second feed (4, 'gw')",
+    "second feed (5, 'gw')"
+   ],
+   3
+  ],
+  [
+   3.462500000000001e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (2, 'sw')",
+    "second feed (5, 'sw')",
+    "second feed (5, 'gw')"
+   ],
+   3
+  ],
+  [
+   3.7875000000000013e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (2, 'gw')",
+    "second feed (3, 'sw')",
+    "second feed (3, 'gw')"
+   ],
+   3
+  ],
+  [
+   3.462500000000001e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (2, 'gw')",
+    "second feed (3, 'sw')",
+    "second feed (4, 'sw')"
+   ],
+   3
+  ],
+  [
+   3.7875000000000013e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (2, 'gw')",
+    "second feed (3, 'sw')",
+    "second feed (4, 'gw')"
+   ],
+   3
+  ],
+  [
+   3.5125000000000013e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (2, 'gw')",
+    "second feed (3, 'sw')",
+    "second feed (5, 'sw')"
+   ],
+   3
+  ],
+  [
+   3.7875000000000013e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (2, 'gw')",
+    "second feed (3, 'sw')",
+    "second feed (5, 'gw')"
+   ],
+   3
+  ],
+  [
+   3.787500000000002e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (2, 'gw')",
+    "second feed (3, 'gw')",
+    "second feed (4, 'sw')"
+   ],
+   3
+  ],
+  [
+   4.112500000000002e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (2, 'gw')",
+    "second feed (3, 'gw')",
+    "second feed (4, 'gw')"
+   ],
+   3
+  ],
+  [
+   3.787500000000002e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (2, 'gw')",
+    "second feed (3, 'gw')",
+    "second feed (5, 'sw')"
+   ],
+   3
+  ],
+  [
+   4.112500000000002e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (2, 'gw')",
+    "second feed (3, 'gw')",
+    "second feed (5, 'gw')"
+   ],
+   3
+  ],
+  [
+   3.787500000000002e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (2, 'gw')",
+    "second feed (4, 'sw')",
+    "second feed (4, 'gw')"
+   ],
+   3
+  ],
+  [
+   3.462500000000001e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (2, 'gw')",
+    "second feed (4, 'sw')",
+    "second feed (5, 'sw')"
+   ],
+   3
+  ],
+  [
+   3.787500000000002e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (2, 'gw')",
+    "second feed (4, 'sw')",
+    "second feed (5, 'gw')"
+   ],
+   3
+  ],
+  [
+   3.787500000000002e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (2, 'gw')",
+    "second feed (4, 'gw')",
+    "second feed (5, 'sw')"
+   ],
+   3
+  ],
+  [
+   4.112500000000002e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (2, 'gw')",
+    "second feed (4, 'gw')",
+    "second feed (5, 'gw')"
+   ],
+   3
+  ],
+  [
+   3.787500000000002e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (2, 'gw')",
+    "second feed (5, 'sw')",
+    "second feed (5, 'gw')"
+   ],
+   3
+  ],
+  [
+   3.462500000000001e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (3, 'sw')",
+    "second feed (3, 'gw')",
+    "second feed (4, 'sw')"
+   ],
+   3
+  ],
+  [
+   3.7875000000000013e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (3, 'sw')",
+    "second feed (3, 'gw')",
+    "second feed (4, 'gw')"
+   ],
+   3
+  ],
+  [
+   3.5125000000000013e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (3, 'sw')",
+    "second feed (3, 'gw')",
+    "second feed (5, 'sw')"
+   ],
+   3
+  ],
+  [
+   3.7875000000000013e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (3, 'sw')",
+    "second feed (3, 'gw')",
+    "second feed (5, 'gw')"
+   ],
+   3
+  ],
+  [
+   3.462500000000001e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (3, 'sw')",
+    "second feed (4, 'sw')",
+    "second feed (4, 'gw')"
+   ],
+   3
+  ],
+  [
+   3.1875000000000007e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (3, 'sw')",
+    "second feed (4, 'sw')",
+    "second feed (5, 'sw')"
+   ],
+   3
+  ],
+  [
+   3.462500000000001e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (3, 'sw')",
+    "second feed (4, 'sw')",
+    "second feed (5, 'gw')"
+   ],
+   3
+  ],
+  [
+   3.5125000000000013e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (3, 'sw')",
+    "second feed (4, 'gw')",
+    "second feed (5, 'sw')"
+   ],
+   3
+  ],
+  [
+   3.7875000000000013e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (3, 'sw')",
+    "second feed (4, 'gw')",
+    "second feed (5, 'gw')"
+   ],
+   3
+  ],
+  [
+   3.5125000000000013e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (3, 'sw')",
+    "second feed (5, 'sw')",
+    "second feed (5, 'gw')"
+   ],
+   3
+  ],
+  [
+   3.787500000000002e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (3, 'gw')",
+    "second feed (4, 'sw')",
+    "second feed (4, 'gw')"
+   ],
+   3
+  ],
+  [
+   3.462500000000001e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (3, 'gw')",
+    "second feed (4, 'sw')",
+    "second feed (5, 'sw')"
+   ],
+   3
+  ],
+  [
+   3.787500000000002e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (3, 'gw')",
+    "second feed (4, 'sw')",
+    "second feed (5, 'gw')"
+   ],
+   3
+  ],
+  [
+   3.787500000000002e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (3, 'gw')",
+    "second feed (4, 'gw')",
+    "second feed (5, 'sw')"
+   ],
+   3
+  ],
+  [
+   4.112500000000002e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (3, 'gw')",
+    "second feed (4, 'gw')",
+    "second feed (5, 'gw')"
+   ],
+   3
+  ],
+  [
+   3.787500000000002e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (3, 'gw')",
+    "second feed (5, 'sw')",
+    "second feed (5, 'gw')"
+   ],
+   3
+  ],
+  [
+   3.462500000000001e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (4, 'sw')",
+    "second feed (4, 'gw')",
+    "second feed (5, 'sw')"
+   ],
+   3
+  ],
+  [
+   3.787500000000002e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (4, 'sw')",
+    "second feed (4, 'gw')",
+    "second feed (5, 'gw')"
+   ],
+   3
+  ],
+  [
+   3.462500000000001e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (4, 'sw')",
+    "second feed (5, 'sw')",
+    "second feed (5, 'gw')"
+   ],
+   3
+  ],
+  [
+   3.787500000000002e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (4, 'gw')",
+    "second feed (5, 'sw')",
+    "second feed (5, 'gw')"
+   ],
+   3
+  ],
+  [
+   3.462500000000001e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (2, 'sw')",
+    "second feed (2, 'gw')",
+    "second feed (3, 'sw')",
+    "second feed (3, 'gw')"
+   ],
+   4
+  ],
+  [
+   3.187500000000001e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (2, 'sw')",
+    "second feed (2, 'gw')",
+    "second feed (3, 'sw')",
+    "second feed (4, 'sw')"
+   ],
+   4
+  ],
+  [
+   3.462500000000001e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (2, 'sw')",
+    "second feed (2, 'gw')",
+    "second feed (3, 'sw')",
+    "second feed (4, 'gw')"
+   ],
+   4
+  ],
+  [
+   3.187500000000001e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (2, 'sw')",
+    "second feed (2, 'gw')",
+    "second feed (3, 'sw')",
+    "second feed (5, 'sw')"
+   ],
+   4
+  ],
+  [
+   3.462500000000001e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (2, 'sw')",
+    "second feed (2, 'gw')",
+    "second feed (3, 'sw')",
+    "second feed (5, 'gw')"
+   ],
+   4
+  ],
+  [
+   3.5125000000000013e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (2, 'sw')",
+    "second feed (2, 'gw')",
+    "second feed (3, 'gw')",
+    "second feed (4, 'sw')"
+   ],
+   4
+  ],
+  [
+   3.7875000000000013e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (2, 'sw')",
+    "second feed (2, 'gw')",
+    "second feed (3, 'gw')",
+    "second feed (4, 'gw')"
+   ],
+   4
+  ],
+  [
+   3.462500000000001e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (2, 'sw')",
+    "second feed (2, 'gw')",
+    "second feed (3, 'gw')",
+    "second feed (5, 'sw')"
+   ],
+   4
+  ],
+  [
+   3.7875000000000013e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (2, 'sw')",
+    "second feed (2, 'gw')",
+    "second feed (3, 'gw')",
+    "second feed (5, 'gw')"
+   ],
+   4
+  ],
+  [
+   3.5125000000000013e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (2, 'sw')",
+    "second feed (2, 'gw')",
+    "second feed (4, 'sw')",
+    "second feed (4, 'gw')"
+   ],
+   4
+  ],
+  [
+   3.1875000000000007e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (2, 'sw')",
+    "second feed (2, 'gw')",
+    "second feed (4, 'sw')",
+    "second feed (5, 'sw')"
+   ],
+   4
+  ],
+  [
+   3.5125000000000013e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (2, 'sw')",
+    "second feed (2, 'gw')",
+    "second feed (4, 'sw')",
+    "second feed (5, 'gw')"
+   ],
+   4
+  ],
+  [
+   3.462500000000001e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (2, 'sw')",
+    "second feed (2, 'gw')",
+    "second feed (4, 'gw')",
+    "second feed (5, 'sw')"
+   ],
+   4
+  ],
+  [
+   3.7875000000000013e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (2, 'sw')",
+    "second feed (2, 'gw')",
+    "second feed (4, 'gw')",
+    "second feed (5, 'gw')"
+   ],
+   4
+  ],
+  [
+   3.462500000000001e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (2, 'sw')",
+    "second feed (2, 'gw')",
+    "second feed (5, 'sw')",
+    "second feed (5, 'gw')"
+   ],
+   4
+  ],
+  [
+   3.187500000000001e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (2, 'sw')",
+    "second feed (3, 'sw')",
+    "second feed (3, 'gw')",
+    "second feed (4, 'sw')"
+   ],
+   4
+  ],
+  [
+   3.462500000000001e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (2, 'sw')",
+    "second feed (3, 'sw')",
+    "second feed (3, 'gw')",
+    "second feed (4, 'gw')"
+   ],
+   4
+  ],
+  [
+   3.187500000000001e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (2, 'sw')",
+    "second feed (3, 'sw')",
+    "second feed (3, 'gw')",
+    "second feed (5, 'sw')"
+   ],
+   4
+  ],
+  [
+   3.462500000000001e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (2, 'sw')",
+    "second feed (3, 'sw')",
+    "second feed (3, 'gw')",
+    "second feed (5, 'gw')"
+   ],
+   4
+  ],
+  [
+   3.187500000000001e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (2, 'sw')",
+    "second feed (3, 'sw')",
+    "second feed (4, 'sw')",
+    "second feed (4, 'gw')"
+   ],
+   4
+  ],
+  [
+   2.9125000000000007e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (2, 'sw')",
+    "second feed (3, 'sw')",
+    "second feed (4, 'sw')",
+    "second feed (5, 'sw')"
+   ],
+   4
+  ],
+  [
+   3.187500000000001e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (2, 'sw')",
+    "second feed (3, 'sw')",
+    "second feed (4, 'sw')",
+    "second feed (5, 'gw')"
+   ],
+   4
+  ],
+  [
+   3.187500000000001e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (2, 'sw')",
+    "second feed (3, 'sw')",
+    "second feed (4, 'gw')",
+    "second feed (5, 'sw')"
+   ],
+   4
+  ],
+  [
+   3.462500000000001e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (2, 'sw')",
+    "second feed (3, 'sw')",
+    "second feed (4, 'gw')",
+    "second feed (5, 'gw')"
+   ],
+   4
+  ],
+  [
+   3.187500000000001e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (2, 'sw')",
+    "second feed (3, 'sw')",
+    "second feed (5, 'sw')",
+    "second feed (5, 'gw')"
+   ],
+   4
+  ],
+  [
+   3.5125000000000013e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (2, 'sw')",
+    "second feed (3, 'gw')",
+    "second feed (4, 'sw')",
+    "second feed (4, 'gw')"
+   ],
+   4
+  ],
+  [
+   3.1875000000000007e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (2, 'sw')",
+    "second feed (3, 'gw')",
+    "second feed (4, 'sw')",
+    "second feed (5, 'sw')"
+   ],
+   4
+  ],
+  [
+   3.5125000000000013e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (2, 'sw')",
+    "second feed (3, 'gw')",
+    "second feed (4, 'sw')",
+    "second feed (5, 'gw')"
+   ],
+   4
+  ],
+  [
+   3.462500000000001e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (2, 'sw')",
+    "second feed (3, 'gw')",
+    "second feed (4, 'gw')",
+    "second feed (5, 'sw')"
+   ],
+   4
+  ],
+  [
+   3.7875000000000013e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (2, 'sw')",
+    "second feed (3, 'gw')",
+    "second feed (4, 'gw')",
+    "second feed (5, 'gw')"
+   ],
+   4
+  ],
+  [
+   3.462500000000001e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (2, 'sw')",
+    "second feed (3, 'gw')",
+    "second feed (5, 'sw')",
+    "second feed (5, 'gw')"
+   ],
+   4
+  ],
+  [
+   3.1875000000000007e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (2, 'sw')",
+    "second feed (4, 'sw')",
+    "second feed (4, 'gw')",
+    "second feed (5, 'sw')"
+   ],
+   4
+  ],
+  [
+   3.5125000000000013e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (2, 'sw')",
+    "second feed (4, 'sw')",
+    "second feed (4, 'gw')",
+    "second feed (5, 'gw')"
+   ],
+   4
+  ],
+  [
+   3.1875000000000007e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (2, 'sw')",
+    "second feed (4, 'sw')",
+    "second feed (5, 'sw')",
+    "second feed (5, 'gw')"
+   ],
+   4
+  ],
+  [
+   3.462500000000001e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (2, 'sw')",
+    "second feed (4, 'gw')",
+    "second feed (5, 'sw')",
+    "second feed (5, 'gw')"
+   ],
+   4
+  ],
+  [
+   3.462500000000001e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (2, 'gw')",
+    "second feed (3, 'sw')",
+    "second feed (3, 'gw')",
+    "second feed (4, 'sw')"
+   ],
+   4
+  ],
+  [
+   3.7875000000000013e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (2, 'gw')",
+    "second feed (3, 'sw')",
+    "second feed (3, 'gw')",
+    "second feed (4, 'gw')"
+   ],
+   4
+  ],
+  [
+   3.5125000000000013e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (2, 'gw')",
+    "second feed (3, 'sw')",
+    "second feed (3, 'gw')",
+    "second feed (5, 'sw')"
+   ],
+   4
+  ],
+  [
+   3.7875000000000013e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (2, 'gw')",
+    "second feed (3, 'sw')",
+    "second feed (3, 'gw')",
+    "second feed (5, 'gw')"
+   ],
+   4
+  ],
+  [
+   3.462500000000001e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (2, 'gw')",
+    "second feed (3, 'sw')",
+    "second feed (4, 'sw')",
+    "second feed (4, 'gw')"
+   ],
+   4
+  ],
+  [
+   3.1875000000000007e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (2, 'gw')",
+    "second feed (3, 'sw')",
+    "second feed (4, 'sw')",
+    "second feed (5, 'sw')"
+   ],
+   4
+  ],
+  [
+   3.462500000000001e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (2, 'gw')",
+    "second feed (3, 'sw')",
+    "second feed (4, 'sw')",
+    "second feed (5, 'gw')"
+   ],
+   4
+  ],
+  [
+   3.5125000000000013e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (2, 'gw')",
+    "second feed (3, 'sw')",
+    "second feed (4, 'gw')",
+    "second feed (5, 'sw')"
+   ],
+   4
+  ],
+  [
+   3.7875000000000013e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (2, 'gw')",
+    "second feed (3, 'sw')",
+    "second feed (4, 'gw')",
+    "second feed (5, 'gw')"
+   ],
+   4
+  ],
+  [
+   3.5125000000000013e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (2, 'gw')",
+    "second feed (3, 'sw')",
+    "second feed (5, 'sw')",
+    "second feed (5, 'gw')"
+   ],
+   4
+  ],
+  [
+   3.787500000000002e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (2, 'gw')",
+    "second feed (3, 'gw')",
+    "second feed (4, 'sw')",
+    "second feed (4, 'gw')"
+   ],
+   4
+  ],
+  [
+   3.462500000000001e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (2, 'gw')",
+    "second feed (3, 'gw')",
+    "second feed (4, 'sw')",
+    "second feed (5, 'sw')"
+   ],
+   4
+  ],
+  [
+   3.787500000000002e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (2, 'gw')",
+    "second feed (3, 'gw')",
+    "second feed (4, 'sw')",
+    "second feed (5, 'gw')"
+   ],
+   4
+  ],
+  [
+   3.787500000000002e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (2, 'gw')",
+    "second feed (3, 'gw')",
+    "second feed (4, 'gw')",
+    "second feed (5, 'sw')"
+   ],
+   4
+  ],
+  [
+   4.112500000000002e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (2, 'gw')",
+    "second feed (3, 'gw')",
+    "second feed (4, 'gw')",
+    "second feed (5, 'gw')"
+   ],
+   4
+  ],
+  [
+   3.787500000000002e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (2, 'gw')",
+    "second feed (3, 'gw')",
+    "second feed (5, 'sw')",
+    "second feed (5, 'gw')"
+   ],
+   4
+  ],
+  [
+   3.462500000000001e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (2, 'gw')",
+    "second feed (4, 'sw')",
+    "second feed (4, 'gw')",
+    "second feed (5, 'sw')"
+   ],
+   4
+  ],
+  [
+   3.787500000000002e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (2, 'gw')",
+    "second feed (4, 'sw')",
+    "second feed (4, 'gw')",
+    "second feed (5, 'gw')"
+   ],
+   4
+  ],
+  [
+   3.462500000000001e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (2, 'gw')",
+    "second feed (4, 'sw')",
+    "second feed (5, 'sw')",
+    "second feed (5, 'gw')"
+   ],
+   4
+  ],
+  [
+   3.787500000000002e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (2, 'gw')",
+    "second feed (4, 'gw')",
+    "second feed (5, 'sw')",
+    "second feed (5, 'gw')"
+   ],
+   4
+  ],
+  [
+   3.462500000000001e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (3, 'sw')",
+    "second feed (3, 'gw')",
+    "second feed (4, 'sw')",
+    "second feed (4, 'gw')"
+   ],
+   4
+  ],
+  [
+   3.1875000000000007e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (3, 'sw')",
+    "second feed (3, 'gw')",
+    "second feed (4, 'sw')",
+    "second feed (5, 'sw')"
+   ],
+   4
+  ],
+  [
+   3.462500000000001e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (3, 'sw')",
+    "second feed (3, 'gw')",
+    "second feed (4, 'sw')",
+    "second feed (5, 'gw')"
+   ],
+   4
+  ],
+  [
+   3.5125000000000013e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (3, 'sw')",
+    "second feed (3, 'gw')",
+    "second feed (4, 'gw')",
+    "second feed (5, 'sw')"
+   ],
+   4
+  ],
+  [
+   3.7875000000000013e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (3, 'sw')",
+    "second feed (3, 'gw')",
+    "second feed (4, 'gw')",
+    "second feed (5, 'gw')"
+   ],
+   4
+  ],
+  [
+   3.5125000000000013e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (3, 'sw')",
+    "second feed (3, 'gw')",
+    "second feed (5, 'sw')",
+    "second feed (5, 'gw')"
+   ],
+   4
+  ],
+  [
+   3.1875000000000007e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (3, 'sw')",
+    "second feed (4, 'sw')",
+    "second feed (4, 'gw')",
+    "second feed (5, 'sw')"
+   ],
+   4
+  ],
+  [
+   3.462500000000001e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (3, 'sw')",
+    "second feed (4, 'sw')",
+    "second feed (4, 'gw')",
+    "second feed (5, 'gw')"
+   ],
+   4
+  ],
+  [
+   3.1875000000000007e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (3, 'sw')",
+    "second feed (4, 'sw')",
+    "second feed (5, 'sw')",
+    "second feed (5, 'gw')"
+   ],
+   4
+  ],
+  [
+   3.5125000000000013e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (3, 'sw')",
+    "second feed (4, 'gw')",
+    "second feed (5, 'sw')",
+    "second feed (5, 'gw')"
+   ],
+   4
+  ],
+  [
+   3.462500000000001e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (3, 'gw')",
+    "second feed (4, 'sw')",
+    "second feed (4, 'gw')",
+    "second feed (5, 'sw')"
+   ],
+   4
+  ],
+  [
+   3.787500000000002e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (3, 'gw')",
+    "second feed (4, 'sw')",
+    "second feed (4, 'gw')",
+    "second feed (5, 'gw')"
+   ],
+   4
+  ],
+  [
+   3.462500000000001e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (3, 'gw')",
+    "second feed (4, 'sw')",
+    "second feed (5, 'sw')",
+    "second feed (5, 'gw')"
+   ],
+   4
+  ],
+  [
+   3.787500000000002e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (3, 'gw')",
+    "second feed (4, 'gw')",
+    "second feed (5, 'sw')",
+    "second feed (5, 'gw')"
+   ],
+   4
+  ],
+  [
+   3.462500000000001e-07,
+   3.140000000000001e-08,
+   [
+    "second feed (4, 'sw')",
+    "second feed (4, 'gw')",
+    "second feed (5, 'sw')",
+    "second feed (5, 'gw')"
+   ],
+   4
+  ]
+ ],
+ "plans": {
+  "2": {
+   "best": [
+    3.462500000000001e-07,
+    3.140000000000001e-08,
+    [
+     "second feed (2, 'sw')",
+     "second feed (3, 'sw')"
+    ],
+    2
+   ],
+   "top5": [
+    [
+     3.462500000000001e-07,
+     3.140000000000001e-08,
+     [
+      "second feed (2, 'sw')",
+      "second feed (3, 'sw')"
+     ],
+     2
+    ],
+    [
+     3.462500000000001e-07,
+     3.140000000000001e-08,
+     [
+      "second feed (2, 'sw')",
+      "second feed (5, 'sw')"
+     ],
+     2
+    ],
+    [
+     3.462500000000001e-07,
+     3.140000000000001e-08,
+     [
+      "second feed (3, 'sw')",
+      "second feed (4, 'sw')"
+     ],
+     2
+    ],
+    [
+     3.462500000000001e-07,
+     3.140000000000001e-08,
+     [
+      "second feed (4, 'sw')",
+      "second feed (5, 'sw')"
+     ],
+     2
+    ],
+    [
+     3.5125000000000013e-07,
+     3.140000000000001e-08,
+     [
+      "second feed (2, 'sw')",
+      "second feed (4, 'sw')"
+     ],
+     2
+    ]
+   ]
+  },
+  "3": {
+   "best": [
+    0.0,
+    3.140000000000001e-08,
+    [
+     "second channel (0, 1)"
+    ],
+    3
+   ],
+   "top5": [
+    [
+     0.0,
+     3.140000000000001e-08,
+     [
+      "second channel (0, 1)"
+     ],
+     3
+    ],
+    [
+     3.1875000000000007e-07,
+     3.140000000000001e-08,
+     [
+      "second feed (2, 'sw')",
+      "second feed (4, 'sw')",
+      "second feed (5, 'sw')"
+     ],
+     3
+    ],
+    [
+     3.1875000000000007e-07,
+     3.140000000000001e-08,
+     [
+      "second feed (3, 'sw')",
+      "second feed (4, 'sw')",
+      "second feed (5, 'sw')"
+     ],
+     3
+    ],
+    [
+     3.187500000000001e-07,
+     3.140000000000001e-08,
+     [
+      "second feed (2, 'sw')",
+      "second feed (3, 'sw')",
+      "second feed (4, 'sw')"
+     ],
+     3
+    ],
+    [
+     3.187500000000001e-07,
+     3.140000000000001e-08,
+     [
+      "second feed (2, 'sw')",
+      "second feed (3, 'sw')",
+      "second feed (5, 'sw')"
+     ],
+     3
+    ]
+   ]
+  },
+  "4": {
+   "best": [
+    0.0,
+    3.140000000000001e-08,
+    [
+     "second channel (0, 1)"
+    ],
+    3
+   ],
+   "top5": [
+    [
+     0.0,
+     3.140000000000001e-08,
+     [
+      "second channel (0, 1)"
+     ],
+     3
+    ],
+    [
+     0.0,
+     3.140000000000001e-08,
+     [
+      "second channel (0, 1)",
+      "second feed (2, 'sw')"
+     ],
+     4
+    ],
+    [
+     0.0,
+     3.140000000000001e-08,
+     [
+      "second channel (0, 1)",
+      "second feed (2, 'gw')"
+     ],
+     4
+    ],
+    [
+     0.0,
+     3.140000000000001e-08,
+     [
+      "second channel (0, 1)",
+      "second feed (3, 'sw')"
+     ],
+     4
+    ],
+    [
+     0.0,
+     3.140000000000001e-08,
+     [
+      "second channel (0, 1)",
+      "second feed (3, 'gw')"
+     ],
+     4
+    ]
+   ]
+  }
+ }
+}

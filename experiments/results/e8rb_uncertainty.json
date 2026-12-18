@@ -1,0 +1,209 @@
+{
+ "beta": {
+  "0.0": {
+   "2": {
+    "plan": [
+     "dual feed (2, 'sw')",
+     "dual feed (3, 'sw')"
+    ],
+    "risk": 3.462500000000001e-07,
+    "of_initial": 0.8419452887537993
+   },
+   "3": {
+    "plan": [
+     "dup channel (0, 1)"
+    ],
+    "risk": 0.0,
+    "of_initial": 0.0
+   },
+   "4": {
+    "plan": [
+     "dup channel (0, 1)"
+    ],
+    "risk": 0.0,
+    "of_initial": 0.0
+   },
+   "leased_dup_only": 0.0
+  },
+  "0.01": {
+   "2": {
+    "plan": [
+     "dual feed (2, 'sw')",
+     "dual feed (3, 'sw')"
+    ],
+    "risk": 3.469000000000002e-07,
+    "of_initial": 0.8435258358662614
+   },
+   "3": {
+    "plan": [
+     "dup channel (0, 1)"
+    ],
+    "risk": 4.1125e-09,
+    "of_initial": 0.009999999999999995
+   },
+   "4": {
+    "plan": [
+     "dup channel (0, 1)",
+     "dual feed (2, 'sw')"
+    ],
+    "risk": 3.7907499999999995e-09,
+    "of_initial": 0.009217629179331301
+   },
+   "leased_dup_only": 0.009999999999999995
+  },
+  "0.05": {
+   "2": {
+    "plan": [
+     "dual feed (2, 'sw')",
+     "dual feed (3, 'sw')"
+    ],
+    "risk": 3.495000000000002e-07,
+    "of_initial": 0.8498480243161095
+   },
+   "3": {
+    "plan": [
+     "dup channel (0, 1)"
+    ],
+    "risk": 2.05625e-08,
+    "of_initial": 0.049999999999999975
+   },
+   "4": {
+    "plan": [
+     "dup channel (0, 1)",
+     "dual feed (4, 'sw')"
+    ],
+    "risk": 1.901875e-08,
+    "of_initial": 0.046246200607902715
+   },
+   "leased_dup_only": 0.049999999999999975
+  },
+  "0.1": {
+   "2": {
+    "plan": [
+     "dual feed (2, 'sw')",
+     "dual feed (3, 'sw')"
+    ],
+    "risk": 3.5275000000000014e-07,
+    "of_initial": 0.8577507598784194
+   },
+   "3": {
+    "plan": [
+     "dup channel (0, 1)"
+    ],
+    "risk": 4.1125e-08,
+    "of_initial": 0.09999999999999995
+   },
+   "4": {
+    "plan": [
+     "dup channel (0, 1)",
+     "dual feed (2, 'sw')"
+    ],
+    "risk": 3.82e-08,
+    "of_initial": 0.09288753799392092
+   },
+   "leased_dup_only": 0.09999999999999995
+  },
+  "0.2": {
+   "2": {
+    "plan": [
+     "dual feed (2, 'sw')",
+     "dual feed (3, 'sw')"
+    ],
+    "risk": 3.592500000000002e-07,
+    "of_initial": 0.8735562310030396
+   },
+   "3": {
+    "plan": [
+     "dup channel (0, 1)"
+    ],
+    "risk": 8.225e-08,
+    "of_initial": 0.1999999999999999
+   },
+   "4": {
+    "plan": [
+     "dup channel (0, 1)",
+     "dual feed (4, 'sw')"
+    ],
+    "risk": 7.705e-08,
+    "of_initial": 0.18735562310030388
+   },
+   "leased_dup_only": 0.1999999999999999
+  }
+ },
+ "uncertainty": {
+  "3": {
+   "R_p5": 9.778614755611716e-08,
+   "R_p50": 5.407439594492135e-07,
+   "R_p95": 3.116581393225992e-06,
+   "share_pairs_over_90": 1.0,
+   "B2": {
+    "nominal_plan": [
+     "dual feed (2, 'sw')",
+     "dual feed (3, 'sw')"
+    ],
+    "stays_optimal": 1.0,
+    "regret_p95": 1.0,
+    "of_initial_p5": 0.6103647726201955,
+    "of_initial_p50": 0.8564819773957524,
+    "of_initial_p95": 0.9584434729833357
+   },
+   "B3": {
+    "nominal_plan": [
+     "dup channel (0, 1)"
+    ],
+    "stays_optimal": 1.0,
+    "regret_p95": NaN,
+    "of_initial_p5": 0.0,
+    "of_initial_p50": 0.0,
+    "of_initial_p95": 0.0
+   },
+   "B4": {
+    "nominal_plan": [
+     "dup channel (0, 1)"
+    ],
+    "stays_optimal": 1.0,
+    "regret_p95": NaN,
+    "of_initial_p5": 0.0,
+    "of_initial_p50": 0.0,
+    "of_initial_p95": 0.0
+   }
+  },
+  "10": {
+   "R_p5": 3.275112752253965e-08,
+   "R_p50": 1.1564288579912539e-06,
+   "R_p95": 5.494116281082103e-05,
+   "share_pairs_over_90": 1.0,
+   "B2": {
+    "nominal_plan": [
+     "dual feed (2, 'sw')",
+     "dual feed (3, 'sw')"
+    ],
+    "stays_optimal": 1.0,
+    "regret_p95": 1.0,
+    "of_initial_p5": 0.34696783274880516,
+    "of_initial_p50": 0.8870764490423042,
+    "of_initial_p95": 0.9931937238766123
+   },
+   "B3": {
+    "nominal_plan": [
+     "dup channel (0, 1)"
+    ],
+    "stays_optimal": 1.0,
+    "regret_p95": NaN,
+    "of_initial_p5": 0.0,
+    "of_initial_p50": 0.0,
+    "of_initial_p95": 0.0
+   },
+   "B4": {
+    "nominal_plan": [
+     "dup channel (0, 1)"
+    ],
+    "stays_optimal": 1.0,
+    "regret_p95": NaN,
+    "of_initial_p5": 0.0,
+    "of_initial_p50": 0.0,
+    "of_initial_p95": 0.0
+   }
+  }
+ }
+}

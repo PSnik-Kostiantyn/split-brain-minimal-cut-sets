@@ -1,0 +1,100 @@
+кластер 2 s=1.0 B=2: greedy 0.7742, fv 0.7742, static 0.7742, best_R 0.7742
+кластер 2 s=1.0 B=4: greedy 0.7738, fv 0.7738, static 0.7738, best_R 0.7499
+кластер 2 s=1.0 B=6: greedy 0.7096, fv 0.7096, static 0.7096, best_R 0.7096
+кластер 2 s=0.1 B=2: greedy 0.9660, fv 0.9660, static 0.9660, best_R 0.9660
+кластер 2 s=0.1 B=4: greedy 0.9660, fv 0.9660, static 0.9660, best_R 0.9622
+кластер 2 s=0.1 B=6: greedy 0.9565, fv 0.9565, static 0.9565, best_R 0.9565
+кластер 2 s=0.01 B=2: greedy 0.9964, fv 0.9964, static 0.9964, best_R 0.9964
+кластер 2 s=0.01 B=4: greedy 0.9964, fv 0.9964, static 0.9964, best_R 0.9960
+кластер 2 s=0.01 B=6: greedy 0.9954, fv 0.9954, static 0.9954, best_R 0.9954
+  89 с
+кластер 5 s=1.0 B=2: greedy 0.7007, fv 0.7007, static 0.7007, best_R 0.7007
+кластер 5 s=1.0 B=4: greedy 0.0496, fv 0.0525, static 0.0525, best_R 0.0496
+кластер 5 s=1.0 B=6: greedy 0.0312, fv 0.0312, static 0.0312, best_R 0.0312
+кластер 5 s=0.1 B=2: greedy 0.7001, fv 0.7001, static 0.7001, best_R 0.7001
+кластер 5 s=0.1 B=4: greedy 0.0052, fv 0.0055, static 0.0055, best_R 0.0052
+кластер 5 s=0.1 B=6: greedy 0.0033, fv 0.0033, static 0.0033, best_R 0.0033
+кластер 5 s=0.01 B=2: greedy 0.7000, fv 0.7000, static 0.7000, best_R 0.7000
+кластер 5 s=0.01 B=4: greedy 0.0005, fv 0.0006, static 0.0006, best_R 0.0005
+кластер 5 s=0.01 B=6: greedy 0.0003, fv 0.0003, static 0.0003, best_R 0.0003
+  312 с
+кластер 8 s=1.0 B=2: greedy 0.7029, fv 0.7043, static 0.7043, best_R 0.7029
+кластер 8 s=1.0 B=4: greedy 0.0464, fv 0.0464, static 0.0464, best_R 0.0464
+кластер 8 s=1.0 B=6: greedy 0.0306, fv 0.0306, static 0.0306, best_R 0.0306
+кластер 8 s=0.1 B=2: greedy 0.7003, fv 0.7004, static 0.7004, best_R 0.7003
+кластер 8 s=0.1 B=4: greedy 0.0048, fv 0.0048, static 0.0048, best_R 0.0048
+кластер 8 s=0.1 B=6: greedy 0.0032, fv 0.0032, static 0.0032, best_R 0.0032
+кластер 8 s=0.01 B=2: greedy 0.7000, fv 0.7000, static 0.7000, best_R 0.7000
+кластер 8 s=0.01 B=4: greedy 0.0005, fv 0.0005, static 0.0005, best_R 0.0005
+кластер 8 s=0.01 B=6: greedy 0.0003, fv 0.0003, static 0.0003, best_R 0.0003
+  406 с
+кластер 11 s=1.0 B=2: greedy 1.0000, fv 1.0000, static 1.0000, best_R 1.0000
+кластер 11 s=1.0 B=4: greedy 0.0200, fv 0.0200, static 0.0200, best_R 0.0200
+кластер 11 s=1.0 B=6: greedy 0.0200, fv 0.0200, static 0.0200, best_R 0.0200
+кластер 11 s=0.1 B=2: greedy 1.0000, fv 1.0000, static 1.0000, best_R 1.0000
+кластер 11 s=0.1 B=4: greedy 0.0020, fv 0.0020, static 0.0020, best_R 0.0020
+кластер 11 s=0.1 B=6: greedy 0.0020, fv 0.0020, static 0.0020, best_R 0.0020
+кластер 11 s=0.01 B=2: greedy 1.0000, fv 1.0000, static 1.0000, best_R 1.0000
+кластер 11 s=0.01 B=4: greedy 0.0002, fv 0.0002, static 0.0002, best_R 0.0002
+кластер 11 s=0.01 B=6: greedy 0.0002, fv 0.0002, static 0.0002, best_R 0.0002
+  445 с
+кластер 14 s=1.0 B=2: greedy 0.9717, fv 0.9717, static 0.9717, best_R 0.9717
+кластер 14 s=1.0 B=4: greedy 0.0330, fv 0.0472, static 0.0472, best_R 0.0330
+кластер 14 s=1.0 B=6: greedy 0.0047, fv 0.0047, static 0.0047, best_R 0.0047
+кластер 14 s=0.1 B=2: greedy 0.9970, fv 0.9970, static 0.9970, best_R 0.9970
+кластер 14 s=0.1 B=4: greedy 0.0035, fv 0.0050, static 0.0050, best_R 0.0035
+кластер 14 s=0.1 B=6: greedy 0.0035, fv 0.0005, static 0.0005, best_R 0.0005
+кластер 14 s=0.01 B=2: greedy 0.9997, fv 0.9997, static 0.9997, best_R 0.9997
+кластер 14 s=0.01 B=4: greedy 0.0003, fv 0.0005, static 0.0005, best_R 0.0003
+кластер 14 s=0.01 B=6: greedy 0.0000, fv 0.0000, static 0.0000, best_R 0.0000
+  648 с
+кластер 17 s=1.0 B=2: greedy 1.0000, fv 1.0000, static 1.0000, best_R 1.0000
+кластер 17 s=1.0 B=4: greedy 1.0000, fv 1.0000, static 1.0000, best_R 1.0000
+кластер 17 s=1.0 B=6: greedy 1.0000, fv 1.0000, static 1.0000, best_R 1.0000
+кластер 17 s=0.1 B=2: greedy 1.0000, fv 1.0000, static 1.0000, best_R 1.0000
+кластер 17 s=0.1 B=4: greedy 1.0000, fv 1.0000, static 1.0000, best_R 1.0000
+кластер 17 s=0.1 B=6: greedy 1.0000, fv 1.0000, static 1.0000, best_R 1.0000
+кластер 17 s=0.01 B=2: greedy 1.0000, fv 1.0000, static 1.0000, best_R 1.0000
+кластер 17 s=0.01 B=4: greedy 1.0000, fv 1.0000, static 1.0000, best_R 1.0000
+кластер 17 s=0.01 B=6: greedy 1.0000, fv 1.0000, static 1.0000, best_R 1.0000
+  710 с
+кластер 20 s=1.0 B=2: greedy 0.3417, fv 0.3417, static 0.3417, best_R 0.3417
+кластер 20 s=1.0 B=4: greedy 0.3417, fv 0.3417, static 0.3417, best_R 0.3051
+кластер 20 s=1.0 B=6: greedy 0.1782, fv 0.1782, static 0.1782, best_R 0.1782
+кластер 20 s=0.1 B=2: greedy 0.3280, fv 0.3280, static 0.3280, best_R 0.3280
+кластер 20 s=0.1 B=4: greedy 0.3280, fv 0.3280, static 0.3280, best_R 0.2877
+кластер 20 s=0.1 B=6: greedy 0.1648, fv 0.1648, static 0.1648, best_R 0.1648
+кластер 20 s=0.01 B=2: greedy 0.3267, fv 0.3267, static 0.3267, best_R 0.3267
+кластер 20 s=0.01 B=4: greedy 0.3267, fv 0.3267, static 0.3267, best_R 0.2859
+кластер 20 s=0.01 B=6: greedy 0.1634, fv 0.1634, static 0.1634, best_R 0.1634
+  883 с
+кластер 23 s=1.0 B=2: greedy 0.5007, fv 0.5007, static 0.5007, best_R 0.5007
+кластер 23 s=1.0 B=4: greedy 0.4285, fv 0.4285, static 0.4285, best_R 0.4092
+кластер 23 s=1.0 B=6: greedy 0.2593, fv 0.2596, static 0.2596, best_R 0.2593
+кластер 23 s=0.1 B=2: greedy 0.4891, fv 0.4891, static 0.4891, best_R 0.4891
+кластер 23 s=0.1 B=4: greedy 0.4160, fv 0.4160, static 0.4160, best_R 0.3922
+кластер 23 s=0.1 B=6: greedy 0.2454, fv 0.2455, static 0.2455, best_R 0.2454
+кластер 23 s=0.01 B=2: greedy 0.4879, fv 0.4879, static 0.4879, best_R 0.4879
+кластер 23 s=0.01 B=4: greedy 0.4148, fv 0.4148, static 0.4148, best_R 0.3904
+кластер 23 s=0.01 B=6: greedy 0.2441, fv 0.2441, static 0.2441, best_R 0.2441
+  1103 с
+кластер 26 s=1.0 B=2: greedy 0.4897, fv 0.4897, static 0.4897, best_R 0.4897
+кластер 26 s=1.0 B=4: greedy 0.3949, fv 0.3949, static 0.3949, best_R 0.2491
+кластер 26 s=1.0 B=6: greedy 0.1435, fv 0.1454, static 0.1454, best_R 0.1435
+кластер 26 s=0.1 B=2: greedy 0.4776, fv 0.4776, static 0.4776, best_R 0.4776
+кластер 26 s=0.1 B=4: greedy 0.3824, fv 0.3824, static 0.3824, best_R 0.2249
+кластер 26 s=0.1 B=6: greedy 0.1287, fv 0.1289, static 0.1289, best_R 0.1287
+кластер 26 s=0.01 B=2: greedy 0.4763, fv 0.4763, static 0.4763, best_R 0.4763
+кластер 26 s=0.01 B=4: greedy 0.3811, fv 0.3811, static 0.3811, best_R 0.2225
+кластер 26 s=0.01 B=6: greedy 0.1272, fv 0.1272, static 0.1272, best_R 0.1272
+  1300 с
+кластер 29 s=1.0 B=2: greedy 0.7289, fv 0.7289, static 0.7289, best_R 0.7289
+кластер 29 s=1.0 B=4: greedy 0.2176, fv 0.2276, static 0.2276, best_R 0.2176
+кластер 29 s=1.0 B=6: greedy 0.0402, fv 0.2126, static 0.2126, best_R 0.0402
+кластер 29 s=0.1 B=2: greedy 0.7274, fv 0.7274, static 0.7274, best_R 0.7274
+кластер 29 s=0.1 B=4: greedy 0.1857, fv 0.1868, static 0.1868, best_R 0.1857
+кластер 29 s=0.1 B=6: greedy 0.0043, fv 0.1851, static 0.1851, best_R 0.0043
+кластер 29 s=0.01 B=2: greedy 0.7273, fv 0.7273, static 0.7273, best_R 0.7273
+кластер 29 s=0.01 B=4: greedy 0.1822, fv 0.1823, static 0.1823, best_R 0.1822
+кластер 29 s=0.01 B=6: greedy 0.0004, fv 0.1822, static 0.1822, best_R 0.0004
+  1550 с

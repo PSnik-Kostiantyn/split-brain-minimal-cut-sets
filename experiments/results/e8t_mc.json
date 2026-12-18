@@ -1,0 +1,48 @@
+{
+ "N": 10000000,
+ "mult": 10.0,
+ "none": {
+  "split_mc": 0.0003413,
+  "split_se": 5.841091630080804e-06,
+  "split_sum1_K3": 0.0004112500000000001,
+  "noctl_mc": 7.8e-05,
+  "noctl_se": 2.792739085557394e-06,
+  "noctl_sum1_K3": 3.1400000000000004e-05,
+  "split_vs_none_added": 0,
+  "split_vs_none_removed": 0,
+  "split_vs_none_z": 0.0
+ },
+ "feed S1": {
+  "split_mc": 0.0003173,
+  "split_se": 5.632045105554513e-06,
+  "split_sum1_K3": 0.00037875000000000007,
+  "noctl_mc": 7.59e-05,
+  "noctl_se": 2.7548909087294226e-06,
+  "noctl_sum1_K3": 3.1400000000000004e-05,
+  "split_vs_none_added": 3,
+  "split_vs_none_removed": 243,
+  "split_vs_none_z": -15.301841113520119
+ },
+ "feed S1+S2": {
+  "split_mc": 0.0002903,
+  "split_se": 5.3871673995709585e-06,
+  "split_sum1_K3": 0.00034625000000000004,
+  "noctl_mc": 7.52e-05,
+  "noctl_se": 2.7421587291767193e-06,
+  "noctl_sum1_K3": 3.1400000000000004e-05,
+  "split_vs_none_added": 3,
+  "split_vs_none_removed": 513,
+  "split_vs_none_z": -22.451498111303408
+ },
+ "carrier": {
+  "split_mc": 2.68e-05,
+  "split_se": 1.6370486174820679e-06,
+  "split_sum1_K3": 0.0,
+  "noctl_mc": 7.4e-05,
+  "noctl_se": 2.7201934490032197e-06,
+  "noctl_sum1_K3": 3.1400000000000004e-05,
+  "split_vs_none_added": 0,
+  "split_vs_none_removed": 3145,
+  "split_vs_none_z": -56.080299571239806
+ }
+}

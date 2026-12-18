@@ -1,0 +1,56 @@
+кластер 1 c=2 B=2: greedy 0.072, fv 0.072, static 0.072, best_R 0.072
+кластер 1 c=2 B=4: greedy 0.030, fv 0.030, static 0.030, best_R 0.030
+кластер 1 c=2 B=6: greedy 0.018, fv 0.018, static 0.018, best_R 0.018
+кластер 1 c=5 B=2: greedy 1.032, fv 1.032, static 1.032, best_R 1.032
+кластер 1 c=5 B=4: greedy 1.032, fv 1.032, static 1.032, best_R 1.032
+кластер 1 c=5 B=6: greedy 0.045, fv 0.045, static 0.045, best_R 0.045
+кластер 1 central: B=2 R 1.644 p 1.290, B=4 R 1.047 p 0.850, B=6 R 1.032 p 0.850; none R 1.644 p 1.250; 747 с
+кластер 5 c=2 B=2: greedy 0.141, fv 0.141, static 0.141, best_R 0.141
+кластер 5 c=2 B=4: greedy 0.084, fv 0.084, static 0.084, best_R 0.084
+кластер 5 c=2 B=6: greedy 0.066, fv 0.050, static 0.050, best_R 0.050
+кластер 5 c=5 B=2: greedy 1.482, fv 1.482, static 1.482, best_R 1.482
+кластер 5 c=5 B=4: greedy 1.464, fv 1.464, static 1.464, best_R 1.464
+кластер 5 c=5 B=6: greedy 0.111, fv 0.111, static 0.111, best_R 0.105
+кластер 5 central: B=2 R 1.515 p 1.130, B=4 R 1.464 p 1.130, B=6 R 1.464 p 1.170; none R 2.115 p 1.510; 1401 с
+кластер 9 c=2 B=2: greedy 4.460, fv 4.460, static 4.460, best_R 4.460
+кластер 9 c=2 B=4: greedy 2.696, fv 3.060, static 3.060, best_R 2.696
+кластер 9 c=2 B=6: greedy 1.680, fv 1.680, static 1.680, best_R 1.680
+кластер 9 c=5 B=2: greedy 4.460, fv 4.460, static 4.460, best_R 4.460
+кластер 9 c=5 B=4: greedy 3.833, fv 3.833, static 3.833, best_R 3.833
+кластер 9 c=5 B=6: greedy 3.833, fv 3.833, static 3.833, best_R 3.833
+кластер 9 central: B=2 R 5.345 p 4.190, B=4 R 3.863 p 3.210, B=6 R 3.833 p 3.300; none R 8.273 p 6.200; 1743 с
+кластер 13 c=2 B=2: greedy 1.740, fv 1.740, static 1.740, best_R 1.740
+кластер 13 c=2 B=4: greedy 0.164, fv 0.164, static 0.164, best_R 0.164
+кластер 13 c=2 B=6: greedy 0.092, fv 0.125, static 0.125, best_R 0.092
+кластер 13 c=5 B=2: greedy 2.531, fv 2.531, static 2.531, best_R 2.531
+кластер 13 c=5 B=4: greedy 2.468, fv 2.468, static 2.468, best_R 2.468
+кластер 13 c=5 B=6: greedy 2.456, fv 2.456, static 2.456, best_R 1.143
+кластер 13 central: B=2 R 3.068 p 2.730, B=4 R 2.486 p 2.160, B=6 R 2.456 p 2.140; none R 3.710 p 3.270; 2823 с
+кластер 17 c=2 B=2: greedy 0.001, fv 0.001, static 0.001, best_R 0.001
+кластер 17 c=2 B=4: greedy 0.001, fv 0.001, static 0.001, best_R 0.001
+кластер 17 c=2 B=6: greedy 0.001, fv 0.001, static 0.001, best_R 0.001
+кластер 17 c=5 B=2: greedy 0.001, fv 0.001, static 0.001, best_R 0.001
+кластер 17 c=5 B=4: greedy 0.001, fv 0.001, static 0.001, best_R 0.001
+кластер 17 c=5 B=6: greedy 0.001, fv 0.001, static 0.001, best_R 0.001
+кластер 17 central: B=2 R 0.001 p 0.000, B=4 R 0.001 p 0.000, B=6 R 0.001 p 0.000; none R 0.001 p 0.000; 2992 с
+кластер 21 c=2 B=2: greedy 0.027, fv 0.027, static 0.027, best_R 0.027
+кластер 21 c=2 B=4: greedy 0.009, fv 0.009, static 0.009, best_R 0.009
+кластер 21 c=2 B=6: greedy 0.006, fv 0.006, static 0.006, best_R 0.006
+кластер 21 c=5 B=2: greedy 0.606, fv 0.606, static 0.606, best_R 0.606
+кластер 21 c=5 B=4: greedy 0.606, fv 0.606, static 0.606, best_R 0.606
+кластер 21 c=5 B=6: greedy 0.018, fv 0.018, static 0.018, best_R 0.018
+кластер 21 central: B=2 R 0.606 p 0.490, B=4 R 0.606 p 0.520, B=6 R 0.606 p 0.550; none R 0.615 p 0.470; 3436 с
+кластер 25 c=2 B=2: greedy 3.206, fv 3.206, static 3.206, best_R 3.206
+кластер 25 c=2 B=4: greedy 1.733, fv 1.610, static 1.610, best_R 1.610
+кластер 25 c=2 B=6: greedy 0.707, fv 0.604, static 0.604, best_R 0.604
+кластер 25 c=5 B=2: greedy 3.723, fv 3.723, static 3.723, best_R 3.723
+кластер 25 c=5 B=4: greedy 3.120, fv 3.120, static 3.120, best_R 3.120
+кластер 25 c=5 B=6: greedy 3.096, fv 3.096, static 3.096, best_R 2.330
+кластер 25 central: B=2 R 3.738 p 2.980, B=4 R 3.129 p 2.660, B=6 R 3.096 p 2.700; none R 5.196 p 3.990; 3973 с
+кластер 29 c=2 B=2: greedy 0.556, fv 0.556, static 0.556, best_R 0.556
+кластер 29 c=2 B=4: greedy 0.096, fv 0.508, static 0.508, best_R 0.096
+кластер 29 c=2 B=6: greedy 0.020, fv 0.048, static 0.048, best_R 0.020
+кластер 29 c=5 B=2: greedy 1.742, fv 1.742, static 1.742, best_R 1.742
+кластер 29 c=5 B=4: greedy 1.682, fv 1.682, static 1.682, best_R 1.682
+кластер 29 c=5 B=6: greedy 0.544, fv 0.544, static 0.544, best_R 0.520
+кластер 29 central: B=2 R 1.742 p 1.580, B=4 R 1.682 p 1.550, B=6 R 1.658 p 1.570; none R 2.390 p 2.140; 4449 с

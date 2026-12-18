@@ -1,0 +1,200 @@
+{
+ "meta": {
+  "description": "Dispatch SCADA with a main control centre (MCC), a backup centre (BCC) and a substation communication node (SUB). Types: A SCADA server able to become master, B front-end processor sending IEC 60870-5-104 commands, C operator workstation. Two islands with A, B and C mean two control centres issuing commands. q values are order-of-magnitude assumptions, not field data."
+ },
+ "types": [
+  "A",
+  "B",
+  "C"
+ ],
+ "nodes": [
+  {
+   "id": "SCADA-1",
+   "type": "A",
+   "site": "MCC",
+   "host": "srv-scada1",
+   "feeder": "MCC-1"
+  },
+  {
+   "id": "SCADA-2",
+   "type": "A",
+   "site": "MCC",
+   "host": "srv-scada2",
+   "feeder": "MCC-2"
+  },
+  {
+   "id": "FEP-1",
+   "type": "B",
+   "site": "MCC",
+   "host": "srv-fep1",
+   "feeder": "MCC-1"
+  },
+  {
+   "id": "FEP-2",
+   "type": "B",
+   "site": "MCC",
+   "host": "srv-fep2",
+   "feeder": "MCC-2"
+  },
+  {
+   "id": "HMI-1",
+   "type": "C",
+   "site": "MCC",
+   "host": "ws-hmi1",
+   "feeder": "MCC-1"
+  },
+  {
+   "id": "HMI-2",
+   "type": "C",
+   "site": "MCC",
+   "host": "ws-hmi2",
+   "feeder": "MCC-2"
+  },
+  {
+   "id": "B-SCADA-1",
+   "type": "A",
+   "site": "BCC",
+   "host": "srv-bscada1",
+   "feeder": "BCC-1"
+  },
+  {
+   "id": "B-SCADA-2",
+   "type": "A",
+   "site": "BCC",
+   "host": "srv-bscada2",
+   "feeder": "BCC-2"
+  },
+  {
+   "id": "B-FEP-1",
+   "type": "B",
+   "site": "BCC",
+   "host": "srv-bfep1",
+   "feeder": "BCC-1"
+  },
+  {
+   "id": "B-FEP-2",
+   "type": "B",
+   "site": "BCC",
+   "host": "srv-bfep2",
+   "feeder": "BCC-2"
+  },
+  {
+   "id": "B-HMI",
+   "type": "C",
+   "site": "BCC",
+   "host": "ws-bhmi",
+   "feeder": "BCC-1"
+  },
+  {
+   "id": "SUB-GW",
+   "type": "B",
+   "site": "SUB",
+   "host": "sub-gw",
+   "feeder": "SUB-1"
+  }
+ ],
+ "edges": [
+  [
+   "SCADA-1",
+   "SCADA-2"
+  ],
+  [
+   "SCADA-1",
+   "FEP-1"
+  ],
+  [
+   "SCADA-2",
+   "FEP-1"
+  ],
+  [
+   "SCADA-1",
+   "FEP-2"
+  ],
+  [
+   "SCADA-2",
+   "FEP-2"
+  ],
+  [
+   "SCADA-1",
+   "HMI-1"
+  ],
+  [
+   "SCADA-2",
+   "HMI-1"
+  ],
+  [
+   "SCADA-1",
+   "HMI-2"
+  ],
+  [
+   "SCADA-2",
+   "HMI-2"
+  ],
+  [
+   "B-SCADA-1",
+   "B-SCADA-2"
+  ],
+  [
+   "B-SCADA-1",
+   "B-FEP-1"
+  ],
+  [
+   "B-SCADA-2",
+   "B-FEP-1"
+  ],
+  [
+   "B-SCADA-1",
+   "B-FEP-2"
+  ],
+  [
+   "B-SCADA-2",
+   "B-FEP-2"
+  ],
+  [
+   "B-SCADA-1",
+   "B-HMI"
+  ],
+  [
+   "B-SCADA-2",
+   "B-HMI"
+  ],
+  [
+   "SCADA-1",
+   "B-SCADA-1"
+  ],
+  [
+   "SCADA-2",
+   "B-SCADA-2"
+  ],
+  [
+   "FEP-1",
+   "SUB-GW"
+  ],
+  [
+   "FEP-2",
+   "SUB-GW"
+  ],
+  [
+   "B-FEP-1",
+   "SUB-GW"
+  ],
+  [
+   "B-FEP-2",
+   "SUB-GW"
+  ]
+ ],
+ "auto_units": {
+  "link": {
+   "intra": 0.0001,
+   "inter": 0.0005
+  },
+  "channel": 0.001,
+  "host": 0.002,
+  "feeder": 0.0005
+ },
+ "q_override": {
+  "channel BCC-MCC": 0.005,
+  "host sub-gw": 0.003,
+  "feeder SUB-1": 0.001
+ }
+}

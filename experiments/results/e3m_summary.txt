@@ -1,0 +1,93 @@
+=== family small: 30 clusters, nodes 13–18, units 31–51
+--- B=2: no measures 145594 splits in 30e6 samples
+  Random             sum  92.6% [85.7, 96.7]  median  90.9%  match any draw 24  harm 202/600 plans
+  Local rule         sum  91.9% [82.5, 98.1]  median  92.5%  match          4  harm 11
+  Centrality         sum  86.0% [75.1, 92.8]  median  80.4%  match          9  harm 5
+  Birnbaum           sum  76.0% [61.2, 84.8]  median  70.1%  match         29  harm 0
+  Fussell–Vesely     sum  76.0% [61.0, 84.9]  median  70.1%  match         29  harm 0
+  Static ranking     sum  76.0% [61.3, 84.8]  median  70.1%  match         29  harm 0
+  Greedy             sum  76.0% [61.6, 84.8]  median  70.1%  match         28  harm 0
+  Exhaustive by (1)  sum  76.0% [61.4, 84.9]  median  70.1%  match         28  harm 0
+  greedy vs best_R: identical
+  fv vs birnbaum: identical
+--- B=4: no measures 145594 splits in 30e6 samples
+  Random             sum  74.6% [68.0, 79.7]  median  68.7%  match any draw 19  harm 81/600 plans
+  Local rule         sum  85.6% [72.7, 93.0]  median  76.3%  match          2  harm 5
+  Centrality         sum  80.1% [61.2, 90.8]  median  70.5%  match          2  harm 3
+  Birnbaum           sum  39.8% [24.9, 49.8]  median  30.5%  match         19  harm 0
+  Fussell–Vesely     sum  39.8% [25.0, 50.0]  median  30.5%  match         19  harm 0
+  Static ranking     sum  39.8% [25.0, 50.0]  median  30.5%  match         19  harm 0
+  Greedy             sum  39.4% [24.5, 49.4]  median  30.2%  match         24  harm 0
+  Exhaustive by (1)  sum  37.4% [22.1, 47.7]  median  24.9%  match         29  harm 0
+  fv vs birnbaum: identical
+--- B=6: no measures 145594 splits in 30e6 samples
+  Random             sum  62.9% [51.6, 69.9]  median  49.6%  match any draw 15  harm 29/600 plans
+  Local rule         sum  76.7% [57.6, 88.4]  median  61.2%  match          2  harm 2
+  Centrality         sum  77.2% [56.9, 89.6]  median  66.2%  match          2  harm 3
+  Birnbaum           sum  21.2% [13.1, 34.8]  median  17.5%  match         23  harm 0
+  Fussell–Vesely     sum  22.4% [13.9, 36.2]  median  17.5%  match         20  harm 0
+  Static ranking     sum  22.4% [13.7, 36.5]  median  17.5%  match         20  harm 0
+  Greedy             sum  21.9% [13.7, 35.4]  median  17.5%  match         20  harm 0
+  Exhaustive by (1)  sum  20.4% [12.3, 33.6]  median  12.1%  match         29  harm 0
+=== family alt: 30 clusters, nodes 11–20, units 22–65
+--- B=2: no measures 575714 splits in 30e6 samples
+  Random             sum  90.9% [88.8, 94.6]  median  90.9%  match any draw 24  harm 170/600 plans
+  Local rule         sum  84.2% [75.3, 94.4]  median  95.5%  match          9  harm 8
+  Centrality         sum  73.3% [66.3, 82.8]  median  85.4%  match         12  harm 7
+  Birnbaum           sum  66.6% [63.2, 73.0]  median  65.5%  match         29  harm 1
+  Fussell–Vesely     sum  66.6% [63.1, 73.2]  median  65.5%  match         29  harm 1
+  Static ranking     sum  66.6% [63.1, 73.1]  median  65.5%  match         29  harm 1
+  Greedy             sum  66.6% [63.2, 73.2]  median  65.5%  match         29  harm 1
+  Exhaustive by (1)  sum  66.6% [63.1, 73.2]  median  65.5%  match         29  harm 1
+  greedy vs best_R: identical
+  fv vs birnbaum: identical
+--- B=4: no measures 575714 splits in 30e6 samples
+  Random             sum  83.7% [81.2, 85.8]  median  75.8%  match any draw 18  harm 77/600 plans
+  Local rule         sum  94.8% [87.1, 100.5]  median  96.4%  match          8  harm 6
+  Centrality         sum  67.9% [64.2, 75.1]  median  68.0%  match          6  harm 2
+  Birnbaum           sum  46.2% [27.4, 56.2]  median  34.4%  match         23  harm 0
+  Fussell–Vesely     sum  46.3% [27.9, 56.1]  median  34.4%  match         22  harm 0
+  Static ranking     sum  46.3% [27.8, 56.3]  median  34.4%  match         22  harm 0
+  Greedy             sum  46.1% [27.5, 56.1]  median  29.2%  match         26  harm 0
+  Exhaustive by (1)  sum  45.8% [26.9, 55.8]  median  29.2%  match         30  harm 0
+--- B=6: no measures 575714 splits in 30e6 samples
+  Random             sum  74.7% [71.7, 77.4]  median  68.9%  match any draw 13  harm 58/600 plans
+  Local rule         sum  77.9% [68.5, 89.2]  median  72.6%  match          7  harm 4
+  Centrality         sum  68.2% [63.5, 75.7]  median  66.2%  match          7  harm 2
+  Birnbaum           sum  38.8% [23.5, 45.9]  median  20.0%  match         28  harm 0
+  Fussell–Vesely     sum  38.8% [23.8, 45.8]  median  20.0%  match         27  harm 0
+  Static ranking     sum  38.8% [23.8, 45.8]  median  20.0%  match         27  harm 0
+  Greedy             sum  38.8% [24.2, 45.8]  median  19.4%  match         28  harm 0
+  Exhaustive by (1)  sum  38.8% [23.6, 45.9]  median  19.4%  match         30  harm 0
+=== Wilcoxon signed-rank on per-cluster ratios, Holm-adjusted
+  small B=2 greedy vs fv (median diff +0.0 pp): p 0.32, Holm 1
+  small B=2 naive vs random (median diff +1.8 pp): p 0.98, Holm 1
+  small B=2 central vs random (median diff -9.9 pp): p 0.0069, Holm 0.15
+  small B=2 fv vs random (median diff -20.9 pp): p 1.2e-07, Holm 3.7e-06
+  small B=4 greedy vs fv (median diff +0.0 pp): p 0.018, Holm 0.36
+  small B=4 greedy vs best_R (median diff +0.0 pp): p 0.043, Holm 0.73
+  small B=4 naive vs random (median diff +6.3 pp): p 0.0025, Holm 0.064
+  small B=4 central vs random (median diff +0.6 pp): p 0.31, Holm 1
+  small B=4 fv vs random (median diff -37.6 pp): p 2e-07, Holm 5.5e-06
+  small B=6 greedy vs fv (median diff +0.0 pp): p 0.25, Holm 1
+  small B=6 greedy vs best_R (median diff +0.0 pp): p 0.011, Holm 0.23
+  small B=6 fv vs birnbaum (median diff +0.0 pp): p 0.11, Holm 1
+  small B=6 naive vs random (median diff +4.1 pp): p 0.031, Holm 0.55
+  small B=6 central vs random (median diff +15.7 pp): p 0.003, Holm 0.072
+  small B=6 fv vs random (median diff -34.0 pp): p 4.7e-06, Holm 0.00012
+  alt B=2 greedy vs fv (median diff +0.0 pp): p 0.32, Holm 1
+  alt B=2 naive vs random (median diff -0.1 pp): p 0.81, Holm 1
+  alt B=2 central vs random (median diff -9.9 pp): p 0.021, Holm 0.4
+  alt B=2 fv vs random (median diff -23.3 pp): p 1.2e-07, Holm 3.7e-06
+  alt B=4 greedy vs fv (median diff +0.0 pp): p 0.043, Holm 0.73
+  alt B=4 greedy vs best_R (median diff +0.0 pp): p 0.068, Holm 1
+  alt B=4 fv vs birnbaum (median diff +0.0 pp): p 0.32, Holm 1
+  alt B=4 naive vs random (median diff +12.9 pp): p 0.0053, Holm 0.12
+  alt B=4 central vs random (median diff -4.6 pp): p 0.49, Holm 1
+  alt B=4 fv vs random (median diff -50.3 pp): p 1.2e-07, Holm 3.7e-06
+  alt B=6 greedy vs fv (median diff +0.0 pp): p 0.72, Holm 1
+  alt B=6 greedy vs best_R (median diff +0.0 pp): p 0.068, Holm 1
+  alt B=6 fv vs birnbaum (median diff +0.0 pp): p 0.32, Holm 1
+  alt B=6 naive vs random (median diff +9.2 pp): p 0.11, Holm 1
+  alt B=6 central vs random (median diff +1.6 pp): p 0.99, Holm 1
+  alt B=6 fv vs random (median diff -46.3 pp): p 1.2e-07, Holm 3.7e-06
